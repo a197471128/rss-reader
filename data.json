@@ -1,13 +1,43 @@
 {
-  "updated": "2026-12-17T18:52:36.801477+00:00",
+  "updated": "2026-12-17T23:25:47.230383+00:00",
   "summary": {
     "total": 78,
     "success": 31,
     "fail": 47,
-    "total_articles": 371
+    "total_articles": 380
   },
   "articles": {
     "hot": [
+      {
+        "title": "小帅宝回应《铜首无欺》出圈 热度：4156925",
+        "link": "https://www.baidu.com/s?wd=%E5%B0%8F%E5%B8%85%E5%AE%9D%E5%9B%9E%E5%BA%94%E3%80%8A%E9%93%9C%E9%A6%96%E6%97%A0%E6%AC%BA%E3%80%8B%E5%87%BA%E5%9C%88&sa=fyb_news&rsv_dl=fyb_news",
+        "summary": "近日，小帅宝回应《铜首无欺》出圈，发帖为自己“人设认证”，称两位“老人” 加一位 “新憨憨”的组合默契、不吃压力，并顺势安利：“谁还没看《铜首无欺》”。",
+        "pubDate": "2026-12-18T05:01:43+08:00",
+        "author": "",
+        "feedTitle": "百度实时热点",
+        "feedName": "百度热搜",
+        "feedColor": "#7c9aff"
+      },
+      {
+        "title": "铁路站台到底要不要禁烟 热度：4831618",
+        "link": "https://www.baidu.com/s?wd=%E9%93%81%E8%B7%AF%E7%AB%99%E5%8F%B0%E5%88%B0%E5%BA%95%E8%A6%81%E4%B8%8D%E8%A6%81%E7%A6%81%E7%83%9F&sa=fyb_news&rsv_dl=fyb_news",
+        "summary": "近日，针对铁路站台是否禁烟一事，有乘客表示支持并呼吁尽快实施。其指出，站台风大，吸烟产生的烟雾会往后吹致多人闻到，且烟头存在烫到他人衣服的风险，希望尽快实施禁烟以解决此类问题。",
+        "pubDate": "2026-12-18T05:01:42+08:00",
+        "author": "",
+        "feedTitle": "百度实时热点",
+        "feedName": "百度热搜",
+        "feedColor": "#7c9aff"
+      },
+      {
+        "title": "广东宏远惨败浙江男篮 热度：5616335",
+        "link": "https://www.baidu.com/s?wd=%E5%B9%BF%E4%B8%9C%E5%AE%8F%E8%BF%9C%E6%83%A8%E8%B4%A5%E6%B5%99%E6%B1%9F%E7%94%B7%E7%AF%AE&sa=fyb_news&rsv_dl=fyb_news",
+        "summary": "12月17日，在广东宏远主场对阵浙江男篮的比赛中，广东队几乎全场落后，最终以55比79惨败。全场55分不仅是本赛季CBA单场最低得分，更直接刷新了广东队史单场得分纪录。此前，广东队史单场最低分为1997年2月16日对阵沈部男篮时的56分，时隔近30年该纪录被打破。",
+        "pubDate": "2026-12-18T05:01:42+08:00",
+        "author": "",
+        "feedTitle": "百度实时热点",
+        "feedName": "百度热搜",
+        "feedColor": "#7c9aff"
+      },
       {
         "title": "新国标充电宝成本最高涨25% 热度：3144000",
         "link": "https://www.baidu.com/s?wd=%E6%96%B0%E5%9B%BD%E6%A0%87%E5%85%85%E7%94%B5%E5%AE%9D%E6%88%90%E6%9C%AC%E6%9C%80%E9%AB%98%E6%B6%A825%25&sa=fyb_news&rsv_dl=fyb_news",
@@ -179,34 +209,44 @@
         "feedColor": "#7c9aff"
       },
       {
-        "title": "美股纳指高开1.8% 英伟达大涨超6% 热度：6571207",
-        "link": "https://www.baidu.com/s?wd=%E7%BE%8E%E8%82%A1%E7%BA%B3%E6%8C%87%E9%AB%98%E5%BC%801.8%25+%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%A4%A7%E6%B6%A8%E8%B6%856%25&sa=fyb_news&rsv_dl=fyb_news",
-        "summary": "12月17日，美股三大指数集体高开，纳斯达克综合指数涨1.84%，标普500指数涨1.30%，道琼斯指数涨0.51%。芯片股走强，费城半导体指数涨4.4%，英伟达涨超6%，台积电、AMD等跟涨。",
-        "pubDate": "2026-12-18T00:02:36+08:00",
-        "author": "",
-        "feedTitle": "百度实时热点",
-        "feedName": "百度热搜",
-        "feedColor": "#7c9aff"
+        "title": " 刚募了千亿美元，AI巨头又“哭穷”了 ",
+        "link": "https://www.huxiu.com/article/4914444.html?f=rss",
+        "summary": " 出品 | 妙投APP作者 | 张贝贝编辑 | 丁萍头图 | 视觉中国Anthropic上市不到一个月，又要借钱买芯片了。12月16日，据路透社报道，Anthropic正在与黑石、阿波罗和高盛等机构洽谈约170亿美元融资，用于购买英伟达芯片。这笔交易属于英伟达推动的5000亿美元AI基础设施融资计划，预计最快在2027年初敲定。但值得注意的是，Anthropic并不缺钱。截至2026年9月底，公司账上现金及现金等价物达到955.62亿美元，加上短期投资 362.83 亿美元，合计约1318.5亿美元。还有不久前，Anthropic依托IPO和私募配售，新发融资规模超千亿美元。刚刚募了这么多钱，",
+        "pubDate": "2026-12-18T07:21:14+08:00",
+        "author": " 张贝贝 ",
+        "feedTitle": " 虎嗅 ",
+        "feedName": "虎嗅",
+        "feedColor": "#c97cff"
       },
       {
-        "title": "中国留学生死亡数月 已高度木乃伊化 热度：6657246",
-        "link": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E7%95%99%E5%AD%A6%E7%94%9F%E6%AD%BB%E4%BA%A1%E6%95%B0%E6%9C%88+%E5%B7%B2%E9%AB%98%E5%BA%A6%E6%9C%A8%E4%B9%83%E4%BC%8A%E5%8C%96&sa=fyb_news&rsv_dl=fyb_news",
-        "summary": "12月9日，英国当地法院就23岁中国留学生刘百川在公寓死亡数月一事举行死因研讯，因遗体严重分解，死因记录为“无法确定”。此前，其遗体于2026年8月7日被发现时已高度木乃伊化。刘百川生前系前杜伦大学硕士生，与母亲最后一次联系为2025年12月7日。",
-        "pubDate": "2026-12-18T00:02:36+08:00",
-        "author": "",
-        "feedTitle": "百度实时热点",
-        "feedName": "百度热搜",
-        "feedColor": "#7c9aff"
+        "title": " 奇瑞、蔚来、江淮合资“不造车”：安徽汽车的“轻整合”实验 ",
+        "link": "https://www.huxiu.com/article/4914458.html?f=rss",
+        "summary": " 本文来自微信公众号： 汽车商业评论 ，编辑：黄大路，作者：推动新汽车向前进这究竟有什么意义？2026年12月10日，上海市市场监督管理局发布了一则经营者集中简易案件公示，公示期截至12月19日。文件涉及安徽汽车版图上最具分量的三家整车企业——奇瑞汽车、蔚来控股与江淮汽车。根据公示，三家车企连同两家本土产业平台签署合资协议，拟在境内新设一家合营企业。从目前公示披露的四项主要业务来看——纯电动乘用车相关技术研发、供应链管理服务、人力资源外包服务以及工业软件销售——这家筹建中的合营企业并不直接指向整车制造（需要说明的是，“主要从事”并不意味着经营范围绝对仅限于此，但基于现有披露信息，其定位更偏向研",
+        "pubDate": "2026-12-18T07:11:31+08:00",
+        "author": " 汽车商业评论 ",
+        "feedTitle": " 虎嗅 ",
+        "feedName": "虎嗅",
+        "feedColor": "#c97cff"
       },
       {
-        "title": "TikTok回应欧盟委员会罚款19.1亿欧元 热度：6756886",
-        "link": "https://www.baidu.com/s?wd=TikTok%E5%9B%9E%E5%BA%94%E6%AC%A7%E7%9B%9F%E5%A7%94%E5%91%98%E4%BC%9A%E7%BD%9A%E6%AC%BE19.1%E4%BA%BF%E6%AC%A7%E5%85%83&sa=fyb_news&rsv_dl=fyb_news",
-        "summary": "北京时间12月17日，针对被欧盟委员会罚款19.1亿欧元一事，TikTok回应称强烈反对，指其基于政治原因而非客观证据，将向欧盟法院上诉。",
-        "pubDate": "2026-12-18T00:02:36+08:00",
-        "author": "",
-        "feedTitle": "百度实时热点",
-        "feedName": "百度热搜",
-        "feedColor": "#7c9aff"
+        "title": " 对外看产品，对内看组织能力 ",
+        "link": "https://www.huxiu.com/article/4914457.html?f=rss",
+        "summary": " 本文来自微信公众号： 方伟看十年 ，作者：投资向善“‘敢为天下后’指的是‘做对的事情’，‘后中争先’指的是‘把事情做对’的能力。‘敢为天下后’指的是产品类别，是因为你猜市场的需求往往很难，但是别人已经把需求明确了，你去满足这个需求，就更确定。‘后中争先’指的是做好产品的能力，没有能力‘后中争先’的地方是绝对不该去的。”——段永平前伯克希尔哈撒韦投资经理（现任摩根大通战略投资组负责人）托德最近在播客访谈中聊起，特斯拉CEO马斯克在2009年的一次午餐中曾建议查理·芒格卖出他所持的比亚迪股份，但芒格听完后非但没有减仓，反而加倍买入。芒格给出的理由是，比亚迪拥有12万名来自顶尖大学的优秀工程师，他",
+        "pubDate": "2026-12-18T07:11:23+08:00",
+        "author": " 方伟看十年© ",
+        "feedTitle": " 虎嗅 ",
+        "feedName": "虎嗅",
+        "feedColor": "#c97cff"
+      },
+      {
+        "title": " 卓越的平庸 ",
+        "link": "https://www.huxiu.com/article/4914146.html?f=rss",
+        "summary": " 本文来自微信公众号：郑立涛，作者：立涛，题图来自：视觉中国2012年，Tesla开始交付Model S。在那之前，电动车在汽车工业里更像一个边缘实验。它们大多笨重、迟缓、跑不远，买电动车意味着消费者要为环保理念牺牲掉大半用车体验。Model S彻底改写了这套延续百年的固有印象：它有豪华轿车的线条、跑车般的加速、足以覆盖日常生活的续航，买回家之后还能像电子产品一样通过软件持续升级。一向苛刻的Consumer Reports给出了99分的测试最高分，形容它&ldquo;像一辆来自另一个星球的车&rdquo;；MotorTrend的11名评委全票把它选为年度车型，这是该奖项创立64年来第一次颁给一",
+        "pubDate": "2026-12-18T07:09:26+08:00",
+        "author": " 郑立涛© ",
+        "feedTitle": " 虎嗅 ",
+        "feedName": "虎嗅",
+        "feedColor": "#c97cff"
       },
       {
         "title": " 内存比处理器还贵，手机厂商开始退回8GB ",
@@ -1651,6 +1691,56 @@
         "feedColor": "#7cfff0"
       },
       {
+        "title": "12月18日新闻早报",
+        "link": "https://www.chinanews.com.cn/iframe/2026/12-18/10750747.shtml",
+        "summary": "",
+        "pubDate": "2026-12-18T07:05:52+08:00",
+        "author": "",
+        "feedTitle": "中新网即时新闻",
+        "feedName": "中新网",
+        "feedColor": "#7cff7c"
+      },
+      {
+        "title": "普京宣布：俄控制乌军多个重要防御枢纽",
+        "link": "https://www.chinanews.com.cn/gj/2026/12-18/10750736.shtml",
+        "summary": "\n　　中新网12月18日电 据俄新社当地时间17日报道，俄罗斯总统普京在俄国防部部务扩大会议上发表讲话，总结2026年俄军作战情况。",
+        "pubDate": "2026-12-18T06:55:56+08:00",
+        "author": "",
+        "feedTitle": "中新网即时新闻",
+        "feedName": "中新网",
+        "feedColor": "#7cff7c"
+      },
+      {
+        "title": "普京宣布：俄控制乌军多个重要防御枢纽",
+        "link": "https://www.chinanews.com.cn/gj/2026/12-18/10750743.shtml",
+        "summary": "\n　　中新网12月18日电 据俄新社当地时间17日报道，俄罗斯总统普京在俄国防部部务扩大会议上发表讲话，总结2026年俄军作战情况。",
+        "pubDate": "2026-12-18T06:52:48+08:00",
+        "author": "",
+        "feedTitle": "中新网即时新闻",
+        "feedName": "中新网",
+        "feedColor": "#7cff7c"
+      },
+      {
+        "title": "中国团队分子筛“极微观”研究获突破 实现从“推测”到原子尺度“观测”",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-18/10750732.shtml",
+        "summary": "\n　　中新网北京12月18日电 (记者 孙自法)“向极微观深入”是当代科学研究的重要方向，也是工业分离领域分子筛材料亟待研究破解、挖掘应用潜力的难题。",
+        "pubDate": "2026-12-18T03:05:39+08:00",
+        "author": "",
+        "feedTitle": "中新网即时新闻",
+        "feedName": "中新网",
+        "feedColor": "#7cff7c"
+      },
+      {
+        "title": "普京表示将回应北约遏制 在受威胁方向部署兵力",
+        "link": "https://www.chinanews.com.cn/gj/2026/12-18/10750731.shtml",
+        "summary": "\n　　中新社莫斯科12月17日电  俄罗斯总统普京17日在俄国防部部务委员会扩大会议上表示，北约持续扩张军事设施、在俄边境附近部署进攻性武器，并以“虚构威胁”为借口对俄实施“全面遏制”，俄方将作出回应，在受到威胁的方向部署相应兵力。",
+        "pubDate": "2026-12-18T03:01:41+08:00",
+        "author": "",
+        "feedTitle": "中新网即时新闻",
+        "feedName": "中新网",
+        "feedColor": "#7cff7c"
+      },
+      {
         "title": "欧盟对俄罗斯发起第22轮制裁",
         "link": "https://www.chinanews.com.cn/gj/2026/12-18/10750730.shtml",
         "summary": "\n　　中新社布鲁塞尔12月17日电 (记者 德永健)欧盟17日对俄罗斯发起第22轮制裁，涉及能源、金融、贸易、体育、签证等多个领域，同时将针对俄罗斯的经济制裁延长至2029年12月末。",
@@ -1799,56 +1889,6 @@
         "feedTitle": "中新网即时新闻",
         "feedName": "中新网",
         "feedColor": "#7cff7c"
-      },
-      {
-        "title": "伪造百万元灾区捐款截图 一男子被西安警方行政拘留",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-17/10750704.shtml",
-        "summary": "\n　　中新网西安12月17日电 (记者 党田野)西安市公安局经济技术开发区分局17日发布警情通报称，近日，有网民在社交平台发布“向甘肃灾区捐款100万元”截图，经核对，同名捐款人实际仅捐0.1元，引发关注。目前，该网民已被依法予以行政拘留。",
-        "pubDate": "2026-12-17T21:56:42+08:00",
-        "author": "",
-        "feedTitle": "中新网即时新闻",
-        "feedName": "中新网",
-        "feedColor": "#7cff7c"
-      },
-      {
-        "title": "日本广岛市通过决议 要求坚持“无核三原则”",
-        "link": "https://www.chinanews.com.cn/gj/2026/12-17/10750711.shtml",
-        "summary": "\n　　日本广岛县广岛市议会17日通过决议案，要求日本政府今后继续坚持“无核三原则”。",
-        "pubDate": "2026-12-17T21:56:22+08:00",
-        "author": "",
-        "feedTitle": "中新网即时新闻",
-        "feedName": "中新网",
-        "feedColor": "#7cff7c"
-      },
-      {
-        "title": "北京丰台重点功能区向价值高地跃升 南中轴“文博矩阵”加速成型",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-17/10750706.shtml",
-        "summary": "\n　　中新网北京12月17日电 (记者 杜燕)2027年，北京市丰台区将加快推进重点功能区发展，坚持重点引领、错位发展，提速南中轴、“两园一河”两大城市活力片区建设，持续提升金融科创双核驱动效能，推动重点片区由空间载体向价值高地加速跃升。",
-        "pubDate": "2026-12-17T21:55:48+08:00",
-        "author": "",
-        "feedTitle": "中新网即时新闻",
-        "feedName": "中新网",
-        "feedColor": "#7cff7c"
-      },
-      {
-        "title": "北京亦庄深入实施“人工智能+”行动 力争2030年智能经济产业规模突破4000亿元",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-17/10750709.shtml",
-        "summary": "\n　　中新网北京12月17日电 (记者 杜燕)北京经济技术开发区(又称“北京亦庄”)今天表示，“十五五”时期，北京经开区将充分发挥人工智能核心牵引作用，深入实施“人工智能+”行动，统筹推进智能终端、智能软件两大优势产业迭代跃升，前瞻布局下一代移动通信、量子信息、太空算力等未来产业，到2030年，智能经济产业规模突破4000亿元，人工智能核心产业规模力争超过2000亿元。",
-        "pubDate": "2026-12-17T21:55:42+08:00",
-        "author": "",
-        "feedTitle": "中新网即时新闻",
-        "feedName": "中新网",
-        "feedColor": "#7cff7c"
-      },
-      {
-        "title": "《黄作梅文存》新书发布讲座在香港举行",
-        "link": "https://www.chinanews.com.cn/dwq/2026/12-17/10750707.shtml",
-        "summary": "\n　　中新网香港12月17日电 (记者 戴梦岚)由团结香港基金及其下属的香港地方志中心主办的“纪念黄作梅诞生110周年暨《黄作梅文存》新书发布讲座”17日在香港皇仁书院举行。",
-        "pubDate": "2026-12-17T21:55:42+08:00",
-        "author": "",
-        "feedTitle": "中新网即时新闻",
-        "feedName": "中新网",
-        "feedColor": "#7cff7c"
       }
     ],
     "finance": [],
@@ -1894,9 +1934,9 @@
         "feedColor": "#7cff7c"
       },
       {
-        "title": "The judgement bubble",
-        "link": "https://openai.com/index/the-judgement-bubble",
-        "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+        "title": "Dynamic Weird Machine Programming",
+        "link": "https://openai.com/index/dynamic-weird-machine-programming",
+        "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
         "pubDate": "2026-12-15T18:00:00+00:00",
         "author": "",
         "feedTitle": "OpenAI News",
@@ -1904,9 +1944,9 @@
         "feedColor": "#7cff7c"
       },
       {
-        "title": "Dynamic Weird Machine Programming",
-        "link": "https://openai.com/index/dynamic-weird-machine-programming",
-        "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+        "title": "The judgement bubble",
+        "link": "https://openai.com/index/the-judgement-bubble",
+        "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
         "pubDate": "2026-12-15T18:00:00+00:00",
         "author": "",
         "feedTitle": "OpenAI News",
@@ -2052,6 +2092,46 @@
         "feedTitle": "OpenAI News",
         "feedName": "OPENAI",
         "feedColor": "#7cff7c"
+      },
+      {
+        "title": " 刚募了千亿美元，AI巨头又“哭穷”了 ",
+        "link": "https://www.huxiu.com/article/4914444.html?f=rss",
+        "summary": " 出品 | 妙投APP作者 | 张贝贝编辑 | 丁萍头图 | 视觉中国Anthropic上市不到一个月，又要借钱买芯片了。12月16日，据路透社报道，Anthropic正在与黑石、阿波罗和高盛等机构洽谈约170亿美元融资，用于购买英伟达芯片。这笔交易属于英伟达推动的5000亿美元AI基础设施融资计划，预计最快在2027年初敲定。但值得注意的是，Anthropic并不缺钱。截至2026年9月底，公司账上现金及现金等价物达到955.62亿美元，加上短期投资 362.83 亿美元，合计约1318.5亿美元。还有不久前，Anthropic依托IPO和私募配售，新发融资规模超千亿美元。刚刚募了这么多钱，",
+        "pubDate": "2026-12-18T07:21:14+08:00",
+        "author": " 张贝贝 ",
+        "feedTitle": " 虎嗅 ",
+        "feedName": "虎嗅",
+        "feedColor": "#c97cff"
+      },
+      {
+        "title": " 奇瑞、蔚来、江淮合资“不造车”：安徽汽车的“轻整合”实验 ",
+        "link": "https://www.huxiu.com/article/4914458.html?f=rss",
+        "summary": " 本文来自微信公众号： 汽车商业评论 ，编辑：黄大路，作者：推动新汽车向前进这究竟有什么意义？2026年12月10日，上海市市场监督管理局发布了一则经营者集中简易案件公示，公示期截至12月19日。文件涉及安徽汽车版图上最具分量的三家整车企业——奇瑞汽车、蔚来控股与江淮汽车。根据公示，三家车企连同两家本土产业平台签署合资协议，拟在境内新设一家合营企业。从目前公示披露的四项主要业务来看——纯电动乘用车相关技术研发、供应链管理服务、人力资源外包服务以及工业软件销售——这家筹建中的合营企业并不直接指向整车制造（需要说明的是，“主要从事”并不意味着经营范围绝对仅限于此，但基于现有披露信息，其定位更偏向研",
+        "pubDate": "2026-12-18T07:11:31+08:00",
+        "author": " 汽车商业评论 ",
+        "feedTitle": " 虎嗅 ",
+        "feedName": "虎嗅",
+        "feedColor": "#c97cff"
+      },
+      {
+        "title": " 对外看产品，对内看组织能力 ",
+        "link": "https://www.huxiu.com/article/4914457.html?f=rss",
+        "summary": " 本文来自微信公众号： 方伟看十年 ，作者：投资向善“‘敢为天下后’指的是‘做对的事情’，‘后中争先’指的是‘把事情做对’的能力。‘敢为天下后’指的是产品类别，是因为你猜市场的需求往往很难，但是别人已经把需求明确了，你去满足这个需求，就更确定。‘后中争先’指的是做好产品的能力，没有能力‘后中争先’的地方是绝对不该去的。”——段永平前伯克希尔哈撒韦投资经理（现任摩根大通战略投资组负责人）托德最近在播客访谈中聊起，特斯拉CEO马斯克在2009年的一次午餐中曾建议查理·芒格卖出他所持的比亚迪股份，但芒格听完后非但没有减仓，反而加倍买入。芒格给出的理由是，比亚迪拥有12万名来自顶尖大学的优秀工程师，他",
+        "pubDate": "2026-12-18T07:11:23+08:00",
+        "author": " 方伟看十年© ",
+        "feedTitle": " 虎嗅 ",
+        "feedName": "虎嗅",
+        "feedColor": "#c97cff"
+      },
+      {
+        "title": " 卓越的平庸 ",
+        "link": "https://www.huxiu.com/article/4914146.html?f=rss",
+        "summary": " 本文来自微信公众号：郑立涛，作者：立涛，题图来自：视觉中国2012年，Tesla开始交付Model S。在那之前，电动车在汽车工业里更像一个边缘实验。它们大多笨重、迟缓、跑不远，买电动车意味着消费者要为环保理念牺牲掉大半用车体验。Model S彻底改写了这套延续百年的固有印象：它有豪华轿车的线条、跑车般的加速、足以覆盖日常生活的续航，买回家之后还能像电子产品一样通过软件持续升级。一向苛刻的Consumer Reports给出了99分的测试最高分，形容它&ldquo;像一辆来自另一个星球的车&rdquo;；MotorTrend的11名评委全票把它选为年度车型，这是该奖项创立64年来第一次颁给一",
+        "pubDate": "2026-12-18T07:09:26+08:00",
+        "author": " 郑立涛© ",
+        "feedTitle": " 虎嗅 ",
+        "feedName": "虎嗅",
+        "feedColor": "#c97cff"
       },
       {
         "title": " 内存比处理器还贵，手机厂商开始退回8GB ",
@@ -2294,7 +2374,87 @@
         "feedColor": "#7cfff0"
       },
       {
-        "title": "我国光学信息处理和二元光学领域的主要奠基人之一金国藩院士去世，享年 97 岁",
+        "title": "三星 Galaxy XCover 8 Pro Scan 三防手机渲染图首曝，自带激光扫码枪",
+        "link": "https://www.ithome.com/1/043/798.htm",
+        "summary": "IT之家 12 月 18 日消息，科技媒体 SammyGuru 昨日（12 月 17 日）发布博文，分享了一组渲染图，展示了三星 Galaxy XCover 8 Pro Scan 三防手机。定位方面，这款手机主要面向仓库、商店和配送场景。机身内置专用激光条码扫描器，同时支持 RFID 与 NFC，可用于库存管理、资产追踪和移动支付。摄像头扫描还能用于文档归档，重度扫描时可加装枪柄式手柄。在耐用性方面，该机采用加固边角和防滑设计，可承受约 8 英尺（约 2.4 米）高度跌落到钢板上。它同时具备 IP65 与 IP68 双重防护，工作温度范围为零下 20 摄氏度至 50 摄氏度。其他配置方面，该机",
+        "pubDate": "2026-12-17T23:08:54+00:00",
+        "author": "",
+        "feedTitle": "IT之家",
+        "feedName": "IT之家",
+        "feedColor": "#7c9aff"
+      },
+      {
+        "title": "美光科技 2027 财年第一财季 GAAP 净利润 472.11 亿美元，同比暴涨 800.97%",
+        "link": "https://www.ithome.com/1/043/791.htm",
+        "summary": "IT之家 12 月 18 日消息，美光科技今日发布 2027 财年（2026 年 9 月 4 日～2027 年 9 月 2 日）第一财季（2026 年 9 月 4 日～2026 年 12 月 3 日）报告：营业总收入：636.13 亿美元（IT之家注：现汇率约合 4269.63 亿元人民币），同比增长 366.27%，环比增长 17.3%毛利润：551.65 亿美元（现汇率约合 3702.61 亿元人民币），同比增长 621.49%，环比增长 17.26%毛利率：86.7%，同比增长 30.7 个百分点，环比下降 0.1 个百分点GAAP 净利润：472.11 亿美元（现汇率约合 3168.7",
+        "pubDate": "2026-12-17T21:06:13+00:00",
+        "author": "",
+        "feedTitle": "IT之家",
+        "feedName": "IT之家",
+        "feedColor": "#7c9aff"
+      },
+      {
+        "title": "苹果 iPad mini（A20 Pro）获 iFixit 5 分可维修性评分",
+        "link": "https://www.ithome.com/1/043/797.htm",
+        "summary": "IT之家 12 月 18 日消息，维修机构 iFixit 现已发布了苹果 iPad mini（A20 Pro）的完整拆解报告，尽管 iPad 系列过去在 iFixit 的可维修性评分中表现不佳，但这款新品通过改进内部结构和零部件布局，在一定程度上改进了可维修性，最终获得了 5 分（满分 10 分）的评分，被 iFixit 评价为“相当不错”。在拆解过程中，iFixit 的 Sam Goldheart 首先对屏幕周围进行加热，以软化固定胶，再将屏幕取下。随后，她拆除数颗十字螺丝和固定支架，断开屏幕排线。Sam Goldheart 指出，iPad mini 使用的屏幕胶更接近 iMac 上采用的泡",
+        "pubDate": "2026-12-17T23:03:08+00:00",
+        "author": "",
+        "feedTitle": "IT之家",
+        "feedName": "IT之家",
+        "feedColor": "#7c9aff"
+      },
+      {
+        "title": "标致史上最强车型：E-T16“超级小钢炮”走向量产，805 马力、零百加速 2.5 秒",
+        "link": "https://www.ithome.com/1/043/796.htm",
+        "summary": "IT之家 12 月 18 日消息，汽车媒体 Autocar 昨日（12 月 17 日）发布博文，报道称标致（Peugeot）已启动 E-T16 的初步开发工作，并着手论证量产的商业可行性。在今年 10 月召开的巴黎车展上，标致公开展示了 E-T16 概念车，开创了“超级热门掀背车 / 超级小钢炮”（hyper-hatch）细分市场，官方称是其汽车历史上最强大的车型。IT之家注：hyper-hatch 由两部分组成：Hot hatch（热门掀背车）：指小型两厢掀背车的高性能版本，比如标致 208 GTi。Hyper-hatch（超级掀背车）：在 hot hatch 之上再加一级，指性能远超普通热",
+        "pubDate": "2026-12-17T23:02:24+00:00",
+        "author": "",
+        "feedTitle": "IT之家",
+        "feedName": "IT之家",
+        "feedColor": "#7c9aff"
+      },
+      {
+        "title": "Epic 喜加一：《My Time at Sandrock》游戏免费领取",
+        "link": "https://www.ithome.com/1/043/785.htm",
+        "summary": "IT之家 12 月 18 日消息，Epic 本周送出的游戏是《My Time at Sandrock》，下周送出的游戏待定。领取链接：《My Time at Sandrock》IT之家附《My Time at Sandrock》游戏简介：《My Time at Sandrock》- 与《波西亚时光》一样，《My Time at Sandrock》的故事发生在一片迷人的末世后土地上。330 年前，这里发生了大灾祸（Day of Calamity），多数现代科技均被摧毁。你接受邀请，成为了 Sandrock 最新的建造者，将动身前往这片荒芜破败的小镇，用自己的双手和可靠的工具，让社群重返往日繁华。",
+        "pubDate": "2026-12-17T16:05:12+00:00",
+        "author": "",
+        "feedTitle": "IT之家",
+        "feedName": "IT之家",
+        "feedColor": "#7c9aff"
+      },
+      {
+        "title": "微软 XBOX 上线“假日福利”，XGP 会员可免费游玩 6 款 B 社游戏部分 DLC",
+        "link": "https://www.ithome.com/1/043/795.htm",
+        "summary": "IT之家 12 月 18 日消息，微软宣布为旗下 6 款 B 社游戏新增 XBOX Game Pass“假日福利”专属权益，涵盖《星空》《毁灭战士：永恒》《掠食》等作品，玩家只要订阅了 XBOX Game Pass 服务，就能免费游玩部分 DLC。需要注意的是，这些免费 DLC 要求的 XGP 会员级别不一致，部分 DLC 只需 Essential 会员即可游玩，部分 DLC 需要 Game Pass Ultimate 会员才可游玩，IT之家整理具体列表如下：游戏DLC 内容支持的 Game Pass 方案《星空》Shattered SpaceUltimate、Premium、PC《毁灭战士：",
+        "pubDate": "2026-12-17T22:49:56+00:00",
+        "author": "",
+        "feedTitle": "IT之家",
+        "feedName": "IT之家",
+        "feedColor": "#7c9aff"
+      },
+      {
+        "title": "摩托罗拉 Moto G Power 2027 手机渲染图曝光：5000 万主摄、天玑 7300e 芯片",
+        "link": "https://www.ithome.com/1/043/794.htm",
+        "summary": "IT之家 12 月 18 日消息，科技媒体 sammyguru 昨日（12 月 17 日）发布博文，分享了一组渲染图，展示了摩托罗拉 Moto G Power 2027，该手机上市后可能会和三星的 Galaxy A28 竞争。外观方面，新机延续了摩托罗拉标志性的织物质感后盖，曝光机型为深蓝配色。后置摄像头模组改为更方正的边框，内含四个圆环，其中一个内嵌闪光灯，周围标识显示主摄为 5000 万像素 Lytia 传感器。影像方面，除了主摄外，鉴于该手机的定位，该媒体预估后置其他镜头只能满足基本使用。前置摄像头方面，该机采用居中挖孔前置摄像头。IT之家附上相关视频如下：配置方面，新机搭载联发科天玑 ",
+        "pubDate": "2026-12-17T22:45:14+00:00",
+        "author": "",
+        "feedTitle": "IT之家",
+        "feedName": "IT之家",
+        "feedColor": "#7c9aff"
+      },
+      {
+        "title": "iPhone 6s Plus / XS Max 两款手机被苹果列入“停产”产品",
+        "link": "https://www.ithome.com/1/043/793.htm",
+        "summary": "IT之家 12 月 18 日消息，根据最新更新的支持文档，苹果公司于昨日（12 月 17 日）正式将 iPhone 6s Plus 和 iPhone XS Max 两款机型正式列入其停产（Obsolete）产品列表。根据苹果官网介绍，停产产品是指苹果停止发售之日起已超过 7 年的产品。苹果会停止为停产产品提供一切硬件服务，服务提供商也无法为停产产品订购部件。公开信息显示，iPhone 6s Plus 于 2015 年与 iPhone 6s 一同发布。随着 iPhone XS 系列上市，该机型在美国市场停止销售，但在部分国家地区，苹果一直将其作为低价机型销售至 2019 年。而 iPhone X",
+        "pubDate": "2026-12-17T22:41:22+00:00",
+        "author": "",
+        "feedTitle": "IT之家",
+        "feedName": "IT之家",
+        "feedColor": "#7c9aff"
+      },
+      {
+        "title": "我国光学信息处理和二元光学领域的主要奠基人之一金国藩院士逝世，享年 97 岁",
         "link": "https://www.ithome.com/1/043/787.htm",
         "summary": "IT之家 12 月 18 日消息，清华大学昨晚对外发布讣告，中国工程院院士、我国著名的光学工程专家、教育家，我国光学仪器、光学信息处理和二元光学领域的主要奠基人之一，清华大学精密仪器系教授金国藩同志，因病医治无效，于 2026 年 12 月 17 日 19 时 10 分在北京逝世，享年 97 岁。讣告提到，金国藩院士于 1929 年 1 月 7 日出生于辽宁沈阳，籍贯浙江绍兴。1946 年至 1950 年就读于北京大学工学院机械系，获学士学位，毕业后留校任教。1952 年进入清华大学工作，历任机械制造系助教、讲师、副教授，1983 年晋升教授，1994 年当选中国工程院院士。1965 年起，历",
         "pubDate": "2026-12-17T17:37:44+00:00",
@@ -2414,84 +2574,14 @@
         "feedColor": "#7c9aff"
       },
       {
-        "title": "小岛秀夫：《OD》游戏即将进入打磨和完善阶段",
-        "link": "https://www.ithome.com/1/043/773.htm",
-        "summary": "IT之家 12 月 17 日消息，小岛秀夫昨日接受日本杂志《anan》采访时透露：“《OD》即将进入打磨和完善阶段…… 虽然我还不知道最终效果会如何，但我觉得这款游戏可能会让人们害怕敲门声。”从目前的公开信息来看，《OD》似乎并不是一款传统意义的恐怖游戏，而是融合了电影叙事、互动体验及心理恐怖。据IT之家此前报道，小岛秀夫称《OD》会“让玩家吓到失禁”，自己正考虑为《OD》游戏特别版附赠尿布。基于对“未知恐惧”的重视，小岛秀夫希望《OD》尽可能保留神秘感，不愿在正式发售前公开太多内容。他表示“我希望不要公开任何信息，直接推出游戏。最好让玩家直到游戏发售后，才真正了解这部作品的内容”。小岛秀夫同",
-        "pubDate": "2026-12-17T14:55:41+00:00",
+        "title": "【钛晨报】十三部门印发指导意见，推动核技术多点赋能实体经济与民生领域；马斯克否认SpaceX与博通合作研发AI芯片；国家移民管理局：6项政策措施支持海南自贸港建设，新增20国公民免签入境海南",
+        "link": "https://www.tmtpost.com/8245032.html",
+        "summary": "幸运咖中国大区CEO潘国飞被免职；腾讯混元发布新一代图像模型Hy Image3.5；大韩航空与韩亚航空完成整合，韩国诞生超大型航空公司；亚马逊云服务：加快后量子密码技术迁移，90%服务已提供支持；Anthropic据报因网络攻击暂停与AI数据公司Mercor合作；两部门：《通知》制定支撑外向型企业产品绿色声明，应对国际碳关税等贸易壁垒；市场监管总局公开征集2027年国家计量技术规范制修订项目；国家太空领域“两个中心”挂牌运行；机器人将有数字身份，《机器人产品标识码》国标正式发布；香港证监会：过去三年在香港注册成立的零售基金数目上升25%至1147只；SpaceX：豁免向特朗普账户提供股票的锁定",
+        "pubDate": "2026-12-18T07:20:00+08:00",
         "author": "",
-        "feedTitle": "IT之家",
-        "feedName": "IT之家",
-        "feedColor": "#7c9aff"
-      },
-      {
-        "title": "网易《逆水寒》手游全新 DIY【拼豆】玩法即将上线：伏羲 AI 加持，拼完还能戴身上",
-        "link": "https://www.ithome.com/1/043/772.htm",
-        "summary": "IT之家 12 月 17 日消息，网易《逆水寒》手游今日官宣，全新 DIY【拼豆】玩法即将上线。12 月 25 日新版本上线当天，即可免费获取佩饰「拼豆小笺」，开启拼豆玩法。从一颗颗豆子的颜色，到整幅图案的设计，再到最后的熨烫定型，现实里拼豆的快乐，都在游戏中进行了还原。玩家只需消耗【轻容染】，就能按自己的创作需求，自由选择 16×16、32×32、64×64 三种规格的豆板，尽情开拼。（16×16、32×32、64×64 三种规格的画板将分别消耗 2/3/4 个轻容染，且不同规格最终生成的配饰模型大小也有所不同。）此外，逆水寒还给玩家请来拼豆搭子 —— 伏羲 AI，可帮玩家一键生成拼豆作品。",
-        "pubDate": "2026-12-17T14:50:02+00:00",
-        "author": "",
-        "feedTitle": "IT之家",
-        "feedName": "IT之家",
-        "feedColor": "#7c9aff"
-      },
-      {
-        "title": "先进芯片没电也得歇菜：国家能源局预计 2030 年全国算力或将“吃”掉 8 个三峡大坝",
-        "link": "https://www.ithome.com/1/043/771.htm",
-        "summary": "IT之家 12 月 17 日消息，据澎湃新闻报道，人工智能快速扩张对电力系统提出了新挑战：以美国为典型，制约因素来自电力供应能力不足，电力基础设施建设滞后于算力扩张，是“算在等电”。近日在《财经》年会“人工智能时代的能源挑战”论坛上，多位行业人士集中讨论了算力扩张与电力系统的对接问题。国家能源局预计，到 2030 年，中国算力用电量将达到 8000 亿千瓦时，约占全社会用电量的 6%。8000 亿千瓦时，相当于 8 个三峡电站的年发电量。如何使电力供应规模和建设节奏与算力发展相匹配，是算电协同的重要议题。电力规划设计总院副院长饶建业对此解释称，8000 亿的电量是现阶段电力规划所考虑的基础保障",
-        "pubDate": "2026-12-17T14:48:52+00:00",
-        "author": "",
-        "feedTitle": "IT之家",
-        "feedName": "IT之家",
-        "feedColor": "#7c9aff"
-      },
-      {
-        "title": "全球最先进之一，美光投资 250 亿美元拟建设在美首个高带宽内存先进封装基地",
-        "link": "https://www.ithome.com/1/043/770.htm",
-        "summary": "IT之家 12 月 17 日消息，美光科技今日宣布计划投资 250 亿美元（IT之家注：现汇率约合 1,677.97 亿元人民币），在纽约州马西（Marcy）建设其在美国本土的首个高带宽内存（HBM）先进封装基地，面向未来 HBM 产品。据官方新闻稿，该基地将配备用于先进封装研发（R&amp;D）与大批量制造的新洁净室空间，全面建成后预计为全球最先进的封装工厂之一。项目总计创造约 1.8 万个岗位，其中包括美光直接提供的 3000 个岗位。公告显示，美光将在马西地块绿地中建设先进封装工厂，规划约 30 万平方英尺洁净室；同时协议在毗邻的 Wolfspeed 马西设施现有洁净室中，于 2028 ",
-        "pubDate": "2026-12-17T14:45:57+00:00",
-        "author": "",
-        "feedTitle": "IT之家",
-        "feedName": "IT之家",
-        "feedColor": "#7c9aff"
-      },
-      {
-        "title": "Circana：《GTA6》创下美国游戏史上最高首发销售额",
-        "link": "https://www.ithome.com/1/043/769.htm",
-        "summary": "IT之家 12 月 17 日消息，据外媒 Kotaku 今天报道，市场数据分析机构 Circana 表示，《GTA6》创下了美国电子游戏史上最高的首发销售额。尽管 Circana 未披露《GTA6》美国市场具体首发销售额，但根据 Take-Two 此前公布的数据，《GTA 6》全球首日零售额达到 37.9 亿美元（IT之家注：现汇率约合 254.38 亿元人民币），创下全球娱乐产品首发销售额新纪录。Circana 分析师马特 · 皮斯卡特拉表示，按发售以来同期累计销售额计算，《GTA6》已成为 PS5 和 XBOX Series 平台最畅销的游戏。对整个游戏行业来说，11 月都是极其亮眼的一个",
-        "pubDate": "2026-12-17T14:42:36+00:00",
-        "author": "",
-        "feedTitle": "IT之家",
-        "feedName": "IT之家",
-        "feedColor": "#7c9aff"
-      },
-      {
-        "title": "美光 6 亿美元牵手 Wolfspeed，联合开发 300mm 碳化硅方案",
-        "link": "https://www.ithome.com/1/043/768.htm",
-        "summary": "IT之家 12 月 17 日消息，美光与 Wolfspeed 今日宣布一项总额 6 亿美元（IT之家注：现汇率约合 40.27 亿元人民币）的多年期战略合作，其中包含 2 亿美元（现汇率约合 13.42 亿元人民币）股权投资，旨在推进下一代半导体技术、加速面向 AI 数据中心的创新，并强化美国本土制造能力。据双方公告，合作聚焦开发 300mm 碳化硅（SiC）方案，用于解决先进封装中的散热问题，主要面向 AI 数据中心及其他高能耗应用；双方另拟在美国本土推进氮化镓（GaN）功率半导体开发。据公告，6 亿美元（现汇率约合 40.27 亿元人民币）交易由三部分构成：联合开发协议、美光对 Wolfs",
-        "pubDate": "2026-12-17T14:32:39+00:00",
-        "author": "",
-        "feedTitle": "IT之家",
-        "feedName": "IT之家",
-        "feedColor": "#7c9aff"
-      },
-      {
-        "title": "打码快挡不住 AI 了！曝 GPT 6.3 Astra 可直接解析马赛克，并识别到文字信息",
-        "link": "https://www.ithome.com/1/043/767.htm",
-        "summary": "IT之家 12 月 17 日消息，OpenAI 最强 AI 模型 GPT-6.3 Astra 一经问世，就展现了超乎想象的能力。而随着使用人数的增多，越来越多的“玩法”也被挖掘了出来，例如通过分析声音或动作轨迹判断用户写的字、20 分钟还原碎纸文件等。而据博主 @笪屹超人 今日分享，GPT 6.3 Astra 甚至可以直接解析马赛克，并准确识别到马赛克中的文字信息。相关操作仅用了 1 分 51 秒。不过该博主也补充，解析马赛克对于马赛克形式是有限制的，简单来说，像素越小，识别越准。马赛克单块尺寸 20×20 像素以上，无法识别。博主表示，为了安全性考虑，大家以后打码建议直接使用纯色不透明色块完",
-        "pubDate": "2026-12-17T14:31:47+00:00",
-        "author": "",
-        "feedTitle": "IT之家",
-        "feedName": "IT之家",
-        "feedColor": "#7c9aff"
-      },
-      {
-        "title": "微软已确定 Microsoft 365 服务功能已完全恢复，原因调查中",
-        "link": "https://www.ithome.com/1/043/766.htm",
-        "summary": "IT之家 12 月 17 日消息，微软于北京时间 12 月 17 日 21:27 发布通报称，经过一段时间的监测，已确认 Microsoft 365 受影响的服务功能完全恢复，官方仍在调查此次故障的根本原因。据IT之家此前报道，从美东时间 17 日凌晨 5:49（北京时间 18:49）开始，微软 Microsoft 365 服务突发宕机，用户可能无法访问多款 Microsoft 365 应用。微软官方在 X 平台证实该故障（MO1596765），受影响的用户可能会陷入登录循环，或遇到 HTTP 503 错误。部分用户在 Reddit 社区中反馈称，自己无法通过桌面端应用登录，但网页版仍可正常使",
-        "pubDate": "2026-12-17T14:29:39+00:00",
-        "author": "",
-        "feedTitle": "IT之家",
-        "feedName": "IT之家",
-        "feedColor": "#7c9aff"
+        "feedTitle": "钛媒体：引领未来商业与生活新知",
+        "feedName": "钛媒体",
+        "feedColor": "#ff7c7c"
       },
       {
         "title": "Physical Intelligence Fuels the Satellite Internet Boom, But Security Risks Remain",
@@ -2518,6 +2608,16 @@
         "link": "https://www.tmtpost.com/8244595.html",
         "summary": "机构打折跑路，市场用脚投票，A股又见“追光”惨案。",
         "pubDate": "2026-12-17T19:52:31+08:00",
+        "author": "",
+        "feedTitle": "钛媒体：引领未来商业与生活新知",
+        "feedName": "钛媒体",
+        "feedColor": "#ff7c7c"
+      },
+      {
+        "title": "矽佳科技两个月冲北交所：利润增6.7倍，六成负债率的扩产还没停",
+        "link": "https://www.tmtpost.com/8244882.html",
+        "summary": "这轮增长主要来自算力芯片。",
+        "pubDate": "2026-12-17T18:30:20+08:00",
         "author": "",
         "feedTitle": "钛媒体：引领未来商业与生活新知",
         "feedName": "钛媒体",
@@ -2568,6 +2668,16 @@
         "link": "https://www.tmtpost.com/8243739.html",
         "summary": "天然气重卡最好的年代，恰好是柴油需要被替代、动力电池又还不够便宜的那段时间。",
         "pubDate": "2026-12-17T16:09:58+08:00",
+        "author": "",
+        "feedTitle": "钛媒体：引领未来商业与生活新知",
+        "feedName": "钛媒体",
+        "feedColor": "#ff7c7c"
+      },
+      {
+        "title": "H股备案放行、国网订单落袋，特锐德股价只涨了3.6%",
+        "link": "https://www.tmtpost.com/8244527.html",
+        "summary": "真正的考验不在备案本身，充电网盈利仍在季度间波动，应收账款周转已拉长到255天，上半年的经营现金流仍是净流出。",
+        "pubDate": "2026-12-17T15:37:13+08:00",
         "author": "",
         "feedTitle": "钛媒体：引领未来商业与生活新知",
         "feedName": "钛媒体",
@@ -2648,26 +2758,6 @@
         "link": "https://www.tmtpost.com/8243744.html",
         "summary": "可当独立上市不再是默认终局。",
         "pubDate": "2026-12-17T12:56:14+08:00",
-        "author": "",
-        "feedTitle": "钛媒体：引领未来商业与生活新知",
-        "feedName": "钛媒体",
-        "feedColor": "#ff7c7c"
-      },
-      {
-        "title": "爱奇艺拟20合1反向拆股，争取满足纳斯达克1美元合规门槛",
-        "link": "https://www.tmtpost.com/8243751.html",
-        "summary": "爱奇艺实施反向ADS拆股，技术性保上市，难改基本面",
-        "pubDate": "2026-12-17T12:53:58+08:00",
-        "author": "",
-        "feedTitle": "钛媒体：引领未来商业与生活新知",
-        "feedName": "钛媒体",
-        "feedColor": "#ff7c7c"
-      },
-      {
-        "title": "辞职后去摆摊，我在市集谋“出路”",
-        "link": "https://www.tmtpost.com/8244212.html",
-        "summary": "跳出职场的另一种人生",
-        "pubDate": "2026-12-17T12:40:09+08:00",
         "author": "",
         "feedTitle": "钛媒体：引领未来商业与生活新知",
         "feedName": "钛媒体",
@@ -3529,200 +3619,200 @@
         "feedColor": "#c97cff"
       },
       {
-        "title": "“法案违宪”！特朗普阻止更多爱泼斯坦案档案公开",
-        "link": "https://www.jiemian.com/article/15460316.html",
-        "summary": "“选择性透明”给受害者带来了二次伤害。",
-        "pubDate": "2026-12-17T23:29:53+08:00",
-        "author": "jianli@jiemian.com(陈升龙)",
-        "feedTitle": "界面rss订阅",
-        "feedName": "界面新闻",
-        "feedColor": "#ff7cd4"
-      },
-      {
-        "title": "国内商品期货夜盘收盘，LPG涨超4%",
-        "link": "https://www.jiemian.com/article/15460321.html",
-        "summary": "甲醇、纯苯、聚乙烯涨超3%，PTA、丙烯、乙二醇、瓶片、短纤、对二甲苯涨超2%；焦炭跌超1%。",
-        "pubDate": "2026-12-17T23:05:29+08:00",
-        "author": "jianli@jiemian.com(界面快报)",
-        "feedTitle": "界面rss订阅",
-        "feedName": "界面新闻",
-        "feedColor": "#ff7cd4"
-      },
-      {
-        "title": "豆包工作：已为350万教师发放价值千元专属会员",
-        "link": "https://www.jiemian.com/article/15460318.html",
-        "summary": "豆包相关负责人在火山引擎FORCE大会上披露，豆包工作已为350万名教师发放6个月专属会员。",
-        "pubDate": "2026-12-17T23:01:06+08:00",
+        "title": "梁杰财遇袭案审判出现重大转折，15岁女嫌犯被准许获释回家",
+        "link": "https://www.jiemian.com/article/15460577.html",
+        "summary": "",
+        "pubDate": "2026-12-18T07:24:54+08:00",
         "author": "jianli@jiemian.com(界面)",
         "feedTitle": "界面rss订阅",
         "feedName": "界面新闻",
         "feedColor": "#ff7cd4"
       },
       {
-        "title": "Moderna涨幅收窄至10%",
-        "link": "https://www.jiemian.com/article/15460306.html",
+        "title": "欧盟与乌克兰签署协定加强国防工业合作",
+        "link": "https://www.jiemian.com/article/15460569.html",
         "summary": "",
-        "pubDate": "2026-12-17T22:48:54+08:00",
+        "pubDate": "2026-12-18T07:24:26+08:00",
         "author": "jianli@jiemian.com(界面快报)",
         "feedTitle": "界面rss订阅",
         "feedName": "界面新闻",
         "feedColor": "#ff7cd4"
       },
       {
-        "title": "“四川乐至县医院外发生伤人事件”？警方辟谣",
-        "link": "https://www.jiemian.com/article/15460300.html",
-        "summary": "据“平安乐至”公众号消息，今年12月，四川乐至警方在工作中发现有网民通过微信群内发布在乐至县人民医院外医护人员救助一伤者的视频，视频中伤者头部流血，身上有数道砍伤的痕迹。该视频一经发出，便迅速吸引了大量网友的关注。经过民警的侦查研判，发现该视频实为网民将外地一事件谎称为发生在乐至县医院外，且诱导网友认为视频中的伤者系被一高中学生砍伤。乐至警方于近日将发布造谣及肆意传播不实信息的许某等人抓获。许某通过将外地视频移花接木，并加入肆意编造的故事情节、猎奇的标题后发布在微信群内以此引发网友的关注和恐慌，进而达到博取眼球、吸引流量的目的。目前，许某等人已被乐至警方依法采取行政处罚。",
-        "pubDate": "2026-12-17T22:39:36+08:00",
+        "title": "王鑫任北京城建集团党委副书记、董事、总经理",
+        "link": "https://www.jiemian.com/article/15460555.html",
+        "summary": "12月17日，北京城建集团召开干部大会，宣布北京市委、市政府关于北京城建集团主要领导任职的决定：王鑫同志任北京城建集团有限责任公司党委副书记、董事、总经理。",
+        "pubDate": "2026-12-18T07:21:54+08:00",
         "author": "jianli@jiemian.com(界面快报)",
         "feedTitle": "界面rss订阅",
         "feedName": "界面新闻",
         "feedColor": "#ff7cd4"
       },
       {
-        "title": "英伟达盘初涨幅扩大至8.3%",
-        "link": "https://www.jiemian.com/article/15460298.html",
+        "title": "网络安全支出将激增，12月以来机构资金净买入超1亿元的概念股有9只",
+        "link": "https://www.jiemian.com/article/15460539.html",
         "summary": "",
-        "pubDate": "2026-12-17T22:38:15+08:00",
-        "author": "jianli@jiemian.com(界面快报)",
-        "feedTitle": "界面rss订阅",
-        "feedName": "界面新闻",
-        "feedColor": "#ff7cd4"
-      },
-      {
-        "title": "美光拟在纽约州投资250亿美元建设在美首个高带宽内存先进封装基地",
-        "link": "https://www.jiemian.com/article/15460291.html",
-        "summary": "12月17日，美光宣布计划在纽约州投资250亿美元，建设其在美国的首个先进封装基地，用于生产高带宽内存（HBM）产品。该基地将配备用于先进封装研发及大规模生产的新洁净室空间。预计总计创造约1.8万个就业岗位，其中包括美光直接提供的3000个岗位。",
-        "pubDate": "2026-12-17T22:36:58+08:00",
-        "author": "jianli@jiemian.com(界面快报)",
-        "feedTitle": "界面rss订阅",
-        "feedName": "界面新闻",
-        "feedColor": "#ff7cd4"
-      },
-      {
-        "title": "美股AI云计算公司走强",
-        "link": "https://www.jiemian.com/article/15460288.html",
-        "summary": "12月17日消息，美股AI云计算公司走强，NEBIUS涨超11%，IREN涨超10%，CoreWeave涨超9%，甲骨文涨超4%。",
-        "pubDate": "2026-12-17T22:35:28+08:00",
-        "author": "jianli@jiemian.com(界面快报)",
-        "feedTitle": "界面rss订阅",
-        "feedName": "界面新闻",
-        "feedColor": "#ff7cd4"
-      },
-      {
-        "title": "青海海西州直辖区发生3.9级地震，暂无人员伤亡和财产损失报告",
-        "link": "https://www.jiemian.com/article/15460280.html",
-        "summary": "据中国地震台网正式测定：北京时间2026年12月17日20时17分35秒在青海海西州直辖区（北纬37.67度，东经95.13度）发生3.9级地震，震源深度10千米。据当地应急部门消息，此次地震目前暂无人员伤亡和财产损失报告。（央视新闻）",
-        "pubDate": "2026-12-17T22:34:45+08:00",
-        "author": "jianli@jiemian.com(界面快报)",
-        "feedTitle": "界面rss订阅",
-        "feedName": "界面新闻",
-        "feedColor": "#ff7cd4"
-      },
-      {
-        "title": "美股光通信板块走强",
-        "link": "https://www.jiemian.com/article/15460276.html",
-        "summary": "",
-        "pubDate": "2026-12-17T22:33:36+08:00",
-        "author": "jianli@jiemian.com(界面快报)",
-        "feedTitle": "界面rss订阅",
-        "feedName": "界面新闻",
-        "feedColor": "#ff7cd4"
-      },
-      {
-        "title": "国家能源局2027年监管工作会议在京举行",
-        "link": "https://www.jiemian.com/article/15460262.html",
-        "summary": "12月17日，国家能源局2027年监管工作会议在京召开。会议强调，要深化改革、系统施治，组织实施“电力市场建设深化提升年”行动，优化高比例新能源、新型储能等参与市场机制，强化市场治理，防范市场风险，在完善全国统一电力市场体系上迈出新步伐。敢于斗争、勇于亮剑，抓好电力领域综合监管五年收官，健全实施电网、油气管网等自然垄断环节监管制度，严肃资质许可监督管理，依法从严纠治违规问题，在强化能源监管执法权威上彰显新担当。防患未然、标本兼治，加强大电网、大坝等运行安全监测分析，组织开展电力安全生产监管，整治薄弱环节，强化应急处置，高标准完成党的二十一大等重大活动保电，在守护新型电力系统本质安全上筑牢新屏障",
-        "pubDate": "2026-12-17T22:33:14+08:00",
-        "author": "jianli@jiemian.com(界面快报)",
-        "feedTitle": "界面rss订阅",
-        "feedName": "界面新闻",
-        "feedColor": "#ff7cd4"
-      },
-      {
-        "title": "利弗莫尔中概股龙头指数盘初上涨1%",
-        "link": "https://www.jiemian.com/article/15460273.html",
-        "summary": "",
-        "pubDate": "2026-12-17T22:32:30+08:00",
-        "author": "jianli@jiemian.com(界面快报)",
-        "feedTitle": "界面rss订阅",
-        "feedName": "界面新闻",
-        "feedColor": "#ff7cd4"
-      },
-      {
-        "title": "美股纳指高开1.8%，英伟达大涨超6%",
-        "link": "https://www.jiemian.com/article/15460267.html",
-        "summary": "",
-        "pubDate": "2026-12-17T22:31:36+08:00",
-        "author": "jianli@jiemian.com(界面快报)",
-        "feedTitle": "界面rss订阅",
-        "feedName": "界面新闻",
-        "feedColor": "#ff7cd4"
-      },
-      {
-        "title": "美团：“跨年好去处”搜索量同比增长230%",
-        "link": "https://www.jiemian.com/article/15460263.html",
-        "summary": "",
-        "pubDate": "2026-12-17T22:29:52+08:00",
+        "pubDate": "2026-12-18T07:21:01+08:00",
         "author": "jianli@jiemian.com(界面)",
         "feedTitle": "界面rss订阅",
         "feedName": "界面新闻",
         "feedColor": "#ff7cd4"
       },
       {
-        "title": "国产冰雪装备热销海外，2026年我国冰雪装备市场有望破千亿元",
-        "link": "https://www.jiemian.com/article/15460260.html",
+        "title": "月内煤炭主题基金净值整体走高",
+        "link": "https://www.jiemian.com/article/15460546.html",
         "summary": "",
-        "pubDate": "2026-12-17T22:14:02+08:00",
+        "pubDate": "2026-12-18T07:20:44+08:00",
         "author": "jianli@jiemian.com(界面)",
         "feedTitle": "界面rss订阅",
         "feedName": "界面新闻",
         "feedColor": "#ff7cd4"
       },
       {
-        "title": "国家防减救灾委办公室、应急管理部持续组织联合会商，调度部署新一轮大范围雨雪冰冻天气防范应对工作",
-        "link": "https://www.jiemian.com/article/15460251.html",
-        "summary": "12月17日上午，国家防灾减灾救灾委员会办公室、应急管理部继续组织交通运输部、中国气象局、国家能源局等部门以及湖北、湖南、安徽等省份专题会商。会商指出，预计12月17日至19日，新一轮雨雪冰冻天气将影响黄河以南大部地区，安徽、河南、湖北、湖南等地部分地区有暴雪或大暴雪，西北地区东部、黄淮南部及以南部分地区气温将较常年同期持续偏低。此轮过程影响范围广、持续时间长、局地雨雪相态复杂，具有一定极端性，灾害防范应对形势严峻复杂。会商强调，要做好电网、通信网和供水、供暖、供气等重要基础设施运行监测，落实易覆冰区域融冰除雪、通信设施加固和应急发电保障等措施，确保医院、养老机构、学校、集中安置点等重点部位不",
-        "pubDate": "2026-12-17T22:11:36+08:00",
-        "author": "jianli@jiemian.com(界面快报)",
-        "feedTitle": "界面rss订阅",
-        "feedName": "界面新闻",
-        "feedColor": "#ff7cd4"
-      },
-      {
-        "title": "江苏点夺技术股份有限公司IPO过会",
-        "link": "https://www.jiemian.com/article/15460245.html",
+        "title": "年内银行二永债发行规模突破2.2万亿元",
+        "link": "https://www.jiemian.com/article/15460527.html",
         "summary": "",
-        "pubDate": "2026-12-17T22:00:02+08:00",
+        "pubDate": "2026-12-18T07:20:31+08:00",
+        "author": "jianli@jiemian.com(界面)",
+        "feedTitle": "界面rss订阅",
+        "feedName": "界面新闻",
+        "feedColor": "#ff7cd4"
+      },
+      {
+        "title": "保险资金稳步入市步伐未停，持续夯实资负联动、管控组合波动",
+        "link": "https://www.jiemian.com/article/15460532.html",
+        "summary": "",
+        "pubDate": "2026-12-18T07:20:08+08:00",
+        "author": "jianli@jiemian.com(界面)",
+        "feedTitle": "界面rss订阅",
+        "feedName": "界面新闻",
+        "feedColor": "#ff7cd4"
+      },
+      {
+        "title": "主动投案，东风康明斯发动机有限公司采购总监张要治接受审查调查",
+        "link": "https://www.jiemian.com/article/15460545.html",
+        "summary": "据中央纪委国家监委驻东风汽车集团有限公司纪检监察组、湖北省襄阳市纪委监委消息：东风康明斯发动机有限公司党委委员、采购总监张要治涉嫌严重违纪违法，已主动投案，目前正接受东风汽车股份有限公司纪委纪律审查和襄阳市樊城区监委监察调查。",
+        "pubDate": "2026-12-18T07:19:44+08:00",
         "author": "jianli@jiemian.com(界面快报)",
         "feedTitle": "界面rss订阅",
         "feedName": "界面新闻",
         "feedColor": "#ff7cd4"
       },
       {
-        "title": "俄方：采取一切措施保护加里宁格勒",
-        "link": "https://www.jiemian.com/article/15460238.html",
-        "summary": "俄罗斯总统新闻秘书佩斯科夫12月17日表示，俄罗斯正采取一切措施保护加里宁格勒，此举是为应对地区周边敌对活动，而非制造紧张局势。佩斯科夫在当天举行的新闻发布会上说，鉴于存在涉及加里宁格勒的对抗性官方言论，俄方正采取相应措施确保加里宁格勒地区的安全。他强调，俄罗斯没有采取任何被认为是“挑动欧洲局势、让局势更紧张”的行动。（新华社）",
-        "pubDate": "2026-12-17T21:58:01+08:00",
+        "title": "三大巨头接连出手，百亿美元级合作彰显AI景气度持续",
+        "link": "https://www.jiemian.com/article/15460516.html",
+        "summary": "",
+        "pubDate": "2026-12-18T07:17:21+08:00",
+        "author": "jianli@jiemian.com(界面)",
+        "feedTitle": "界面rss订阅",
+        "feedName": "界面新闻",
+        "feedColor": "#ff7cd4"
+      },
+      {
+        "title": "岁末“超级央行周”“鹰”声来袭",
+        "link": "https://www.jiemian.com/article/15460493.html",
+        "summary": "",
+        "pubDate": "2026-12-18T07:16:21+08:00",
+        "author": "jianli@jiemian.com(界面)",
+        "feedTitle": "界面rss订阅",
+        "feedName": "界面新闻",
+        "feedColor": "#ff7cd4"
+      },
+      {
+        "title": "美光科技：DRAM库存非常紧张，低于115天",
+        "link": "https://www.jiemian.com/article/15460522.html",
+        "summary": "当地时间12月17日，美光科技在财报电话会上表示，2027财年第一季度期末库存110亿美元，库存周转天数115天，环比下降14天。DRAM、NAND库存周转天数均环比回落，DRAM降幅更大。DRAM库存非常紧张，低于115天。基于供需判断，公司预计直至2028财年，库存周转天数维持在本季度水平或更低。",
+        "pubDate": "2026-12-18T07:16:19+08:00",
         "author": "jianli@jiemian.com(界面快报)",
         "feedTitle": "界面rss订阅",
         "feedName": "界面新闻",
         "feedColor": "#ff7cd4"
       },
       {
-        "title": "国家图书馆今天联合发布古籍数字资源约1.3万部",
-        "link": "https://www.jiemian.com/article/15460228.html",
-        "summary": "今天（12月17日），国家图书馆联合多家古籍存藏机构发布古籍数字资源13896部，其中“中华古籍资源库”新增发布7336部。至此，全国古籍及特藏文献影像资源总量达17.6万部（件）。（央视新闻）",
-        "pubDate": "2026-12-17T21:46:21+08:00",
+        "title": "AI对数学研究的影响被《科学》杂志评为年度头号突破",
+        "link": "https://www.jiemian.com/article/15460515.html",
+        "summary": "美国《科学》杂志12月17日公布其评选的2026年度十大科学突破，人工智能（AI）对数学研究的变革性影响获评年度头号突破。《科学》杂志认为，今年以来，AI在数学研究领域取得一系列重要进展，已进入数学研究前沿，并在短时间内接连推动长期研究难题取得重要成果。（新华社）",
+        "pubDate": "2026-12-18T07:16:01+08:00",
         "author": "jianli@jiemian.com(界面快报)",
         "feedTitle": "界面rss订阅",
         "feedName": "界面新闻",
         "feedColor": "#ff7cd4"
       },
       {
-        "title": "保利集团与海南省签署深化战略合作协议",
-        "link": "https://www.jiemian.com/article/15460218.html",
-        "summary": "据保利发展控股消息，12月17日，保利集团党委书记、董事长祖斌与海南省委书记冯飞举行会谈，共同见证签署深化战略合作协议。根据协议，双方将在贸易、文旅、城市更新、智慧工程、科研转化等领域开展务实合作。",
-        "pubDate": "2026-12-17T21:43:48+08:00",
+        "title": "原材料成本高企，碳纤维、焦炭产品涨价",
+        "link": "https://www.jiemian.com/article/15460488.html",
+        "summary": "",
+        "pubDate": "2026-12-18T07:15:46+08:00",
+        "author": "jianli@jiemian.com(界面)",
+        "feedTitle": "界面rss订阅",
+        "feedName": "界面新闻",
+        "feedColor": "#ff7cd4"
+      },
+      {
+        "title": "界面早报 | 国务院食安办对哈尔滨屠宰销售濒死猪肉事件查处挂牌督办；快手因“幽灵外卖”被罚4.17亿元",
+        "link": "https://www.jiemian.com/article/15460331.html",
+        "summary": "国家发展改革委召开支持民营企业参与场景建设对接会；英国央行意外维持基准利率在4%不变；美股收盘：三大指数均大幅收涨、费城半导体指数两日涨幅创2002年以来最大，英伟达大涨近12%市值增加3520亿美元。",
+        "pubDate": "2026-12-18T07:15:28+08:00",
+        "author": "jianli@jiemian.com(界面综合)",
+        "feedTitle": "界面rss订阅",
+        "feedName": "界面新闻",
+        "feedColor": "#ff7cd4"
+      },
+      {
+        "title": "耐克第二季度营收110亿美元，成本削减已见成效",
+        "link": "https://www.jiemian.com/article/15460507.html",
+        "summary": "",
+        "pubDate": "2026-12-18T07:14:34+08:00",
+        "author": "jianli@jiemian.com(界面)",
+        "feedTitle": "界面rss订阅",
+        "feedName": "界面新闻",
+        "feedColor": "#ff7cd4"
+      },
+      {
+        "title": "武契奇重任塞尔维亚前进党主席",
+        "link": "https://www.jiemian.com/article/15460500.html",
+        "summary": "塞尔维亚前总统武契奇12月17日当选塞尔维亚前进党主席，重掌这一前执政党。他表示自己对该党选举失利担责，并承诺推进党内改革。武契奇曾于2012年至2023年5月领导前进党，后于2023年5月辞去党主席职务，提议时任国防部长武切维奇接任，并宣布将成立以前进党为核心的跨党派政治组织“人民和国家运动”。（新华社）",
+        "pubDate": "2026-12-18T07:13:14+08:00",
+        "author": "jianli@jiemian.com(界面快报)",
+        "feedTitle": "界面rss订阅",
+        "feedName": "界面新闻",
+        "feedColor": "#ff7cd4"
+      },
+      {
+        "title": "一名中国公民在智利遭持枪抢劫后身亡，中使馆发布安全提醒",
+        "link": "https://www.jiemian.com/article/15460495.html",
+        "summary": "中国驻智利大使馆12月18日通报，当地时间12月17日上午，智利首都大区发生一起歹徒持枪抢劫并致我同胞死亡事件，性质十分恶劣。驻智利使馆对此高度重视，已第一时间启动领事保护应急机制，向智强力部门提出交涉，要求其加大侦查力度，尽快将凶手缉拿归案，切实保护在智中国公民生命财产安全。同时使馆已同受害者家属取得联系，将按规定协助开展善后工作。中国驻智利大使馆再次提醒在智中国公民密切关注当地治安形势，循正规渠道入智，提高安全防范意识，尽量避免现金交易或随身携带大量现金。如遇紧急情况，请及时报警。",
+        "pubDate": "2026-12-18T07:12:38+08:00",
+        "author": "jianli@jiemian.com(界面快报)",
+        "feedTitle": "界面rss订阅",
+        "feedName": "界面新闻",
+        "feedColor": "#ff7cd4"
+      },
+      {
+        "title": "美光科技：公司2027年高带宽内存产能全部售罄，价格与供货规模均已敲定",
+        "link": "https://www.jiemian.com/article/15460480.html",
+        "summary": "当地时间12月17日，美光科技在2027财年第一季度财报电话会上表示，美光在高带宽内存（HBM）全产品线上持续稳步推进。公司2027日历年的高带宽内存（HBM）产能已全部售罄，价格与供货规模均已敲定。HBM4持续顺利上量，公司预计，2027日历年年初，HBM4的比特出货量将超过HBM3E。美光已向多家客户送样HBM4E。此外，基于1δ DRAM技术的HBM5也在研发进程中。",
+        "pubDate": "2026-12-18T07:12:01+08:00",
+        "author": "jianli@jiemian.com(界面快报)",
+        "feedTitle": "界面rss订阅",
+        "feedName": "界面新闻",
+        "feedColor": "#ff7cd4"
+      },
+      {
+        "title": "伊朗外长：不会向敌人的经济压力屈服",
+        "link": "https://www.jiemian.com/article/15460472.html",
+        "summary": "",
+        "pubDate": "2026-12-18T07:03:51+08:00",
+        "author": "jianli@jiemian.com(界面快报)",
+        "feedTitle": "界面rss订阅",
+        "feedName": "界面新闻",
+        "feedColor": "#ff7cd4"
+      },
+      {
+        "title": "以媒：以色列与德国签署价值约50亿美元防务交易",
+        "link": "https://www.jiemian.com/article/15460464.html",
+        "summary": "",
+        "pubDate": "2026-12-18T07:03:27+08:00",
         "author": "jianli@jiemian.com(界面快报)",
         "feedTitle": "界面rss订阅",
         "feedName": "界面新闻",
