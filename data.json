@@ -1,13 +1,93 @@
 {
-  "updated": "2026-12-18T18:42:08.870566+00:00",
+  "updated": "2026-12-18T23:29:02.883098+00:00",
   "summary": {
     "total": 78,
-    "success": 31,
-    "fail": 47,
-    "total_articles": 368
+    "success": 30,
+    "fail": 48,
+    "total_articles": 372
   },
   "articles": {
     "hot": [
+      {
+        "title": "《复联5》为何打动不了观众 热度：3433423",
+        "link": "https://www.baidu.com/s?wd=%E3%80%8A%E5%A4%8D%E8%81%945%E3%80%8B%E4%B8%BA%E4%BD%95%E6%89%93%E5%8A%A8%E4%B8%8D%E4%BA%86%E8%A7%82%E4%BC%97&sa=fyb_news&rsv_dl=fyb_news",
+        "summary": "",
+        "pubDate": "2026-12-19T05:01:26+08:00",
+        "author": "",
+        "feedTitle": "百度实时热点",
+        "feedName": "百度热搜",
+        "feedColor": "#7c9aff"
+      },
+      {
+        "title": "2026年中国篮球名人堂入堂名单公布 热度：4172613",
+        "link": "https://www.baidu.com/s?wd=2026%E5%B9%B4%E4%B8%AD%E5%9B%BD%E7%AF%AE%E7%90%83%E5%90%8D%E4%BA%BA%E5%A0%82%E5%85%A5%E5%A0%82%E5%90%8D%E5%8D%95%E5%85%AC%E5%B8%83&sa=fyb_news&rsv_dl=fyb_news",
+        "summary": "",
+        "pubDate": "2026-12-19T05:01:26+08:00",
+        "author": "",
+        "feedTitle": "百度实时热点",
+        "feedName": "百度热搜",
+        "feedColor": "#7c9aff"
+      },
+      {
+        "title": "轮椅学生独自乘车遇难题众人帮扶 热度：4556028",
+        "link": "https://www.baidu.com/s?wd=%E8%BD%AE%E6%A4%85%E5%AD%A6%E7%94%9F%E7%8B%AC%E8%87%AA%E4%B9%98%E8%BD%A6%E9%81%87%E9%9A%BE%E9%A2%98%E4%BC%97%E4%BA%BA%E5%B8%AE%E6%89%B6&sa=fyb_news&rsv_dl=fyb_news",
+        "summary": "",
+        "pubDate": "2026-12-19T05:01:26+08:00",
+        "author": "",
+        "feedTitle": "百度实时热点",
+        "feedName": "百度热搜",
+        "feedColor": "#7c9aff"
+      },
+      {
+        "title": "国产最大敞开式硬岩掘进机下线 热度：5033455",
+        "link": "https://www.baidu.com/s?wd=%E5%9B%BD%E4%BA%A7%E6%9C%80%E5%A4%A7%E6%95%9E%E5%BC%80%E5%BC%8F%E7%A1%AC%E5%B2%A9%E6%8E%98%E8%BF%9B%E6%9C%BA%E4%B8%8B%E7%BA%BF&sa=fyb_news&rsv_dl=fyb_news",
+        "summary": "12月18日，国产最大敞开式硬岩掘进机“破壁号”在江苏常熟下线。该设备实现关键零部件100%国产化，搭载首套国产直径7.6米主轴承，将在江西高速公路隧道项目应用。此次下线将开启首次工程验证，对推进重大装备自主可控意义重大。",
+        "pubDate": "2026-12-19T05:01:25+08:00",
+        "author": "",
+        "feedTitle": "百度实时热点",
+        "feedName": "百度热搜",
+        "feedColor": "#7c9aff"
+      },
+      {
+        "title": "网友投诉学校要求教师1天打4次卡 热度：5118953",
+        "link": "https://www.baidu.com/s?wd=%E7%BD%91%E5%8F%8B%E6%8A%95%E8%AF%89%E5%AD%A6%E6%A0%A1%E8%A6%81%E6%B1%82%E6%95%99%E5%B8%881%E5%A4%A9%E6%89%934%E6%AC%A1%E5%8D%A1&sa=fyb_news&rsv_dl=fyb_news",
+        "summary": "12月15日，有网友投诉简阳市有学校要求教师一天打四次卡，称忘打卡会被扣绩效。18日，简阳市教育局回应称，经核查，学校结合实际建立考勤机制，未发现因教师“打卡”扣除绩效现象。",
+        "pubDate": "2026-12-19T05:01:25+08:00",
+        "author": "",
+        "feedTitle": "百度实时热点",
+        "feedName": "百度热搜",
+        "feedColor": "#7c9aff"
+      },
+      {
+        "title": "中方回应日本通过新版“安保三文件” 热度：5422273",
+        "link": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E6%97%A5%E6%9C%AC%E9%80%9A%E8%BF%87%E6%96%B0%E7%89%88%E2%80%9C%E5%AE%89%E4%BF%9D%E4%B8%89%E6%96%87%E4%BB%B6%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
+        "summary": "12月18日，日本政府通过新版“安保三文件”，提出未来5年防卫预算增加54％并称中国为“最大战略挑战”。中方对此强烈不满、坚决反对，已向日方提出严正交涉，并呼吁各方高度警惕、坚决遏止日本“再军事化”图谋。",
+        "pubDate": "2026-12-19T05:01:24+08:00",
+        "author": "",
+        "feedTitle": "百度实时热点",
+        "feedName": "百度热搜",
+        "feedColor": "#7c9aff"
+      },
+      {
+        "title": "冰雪大世界出片邪修看呆代拍 热度：5988229",
+        "link": "https://www.baidu.com/s?wd=%E5%86%B0%E9%9B%AA%E5%A4%A7%E4%B8%96%E7%95%8C%E5%87%BA%E7%89%87%E9%82%AA%E4%BF%AE%E7%9C%8B%E5%91%86%E4%BB%A3%E6%8B%8D&sa=fyb_news&rsv_dl=fyb_news",
+        "summary": "12月16日，第二十八届哈尔滨冰雪大世界正式开园迎客。 随着园区陆续亮灯，热门拍照点位也热闹起来。年轻游客因携带相机不便，改用手机搭配补光灯等新装备自拍出片。其出色的拍照效果与便捷的玩法，让在场的专业代拍摄影师感到意外，直呼有些玩法他们都没试过。",
+        "pubDate": "2026-12-19T05:01:24+08:00",
+        "author": "",
+        "feedTitle": "百度实时热点",
+        "feedName": "百度热搜",
+        "feedColor": "#7c9aff"
+      },
+      {
+        "title": "中国驻札幌总领馆发布提醒 热度：6176483",
+        "link": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E9%A9%BB%E6%9C%AD%E5%B9%8C%E6%80%BB%E9%A2%86%E9%A6%86%E5%8F%91%E5%B8%83%E6%8F%90%E9%86%92&sa=fyb_news&rsv_dl=fyb_news",
+        "summary": "12月18日20时54分，千岛群岛发生7.0级地震，震源深度80千米。日本气象厅称暂无引发海啸风险。中国驻札幌总领馆提醒北海道、岩手县等地中国公民警惕余震及次生灾害，遵循当地避难指令，做好防灾备灾，并建议通过“中国领事”APP或小程序登记以便及时获助。",
+        "pubDate": "2026-12-19T05:01:24+08:00",
+        "author": "",
+        "feedTitle": "百度实时热点",
+        "feedName": "百度热搜",
+        "feedColor": "#7c9aff"
+      },
       {
         "title": "女孩连续两年冬季租房给流浪猫安家 热度：3134807",
         "link": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%A9%E8%BF%9E%E7%BB%AD%E4%B8%A4%E5%B9%B4%E5%86%AC%E5%AD%A3%E7%A7%9F%E6%88%BF%E7%BB%99%E6%B5%81%E6%B5%AA%E7%8C%AB%E5%AE%89%E5%AE%B6&sa=fyb_news&rsv_dl=fyb_news",
@@ -129,84 +209,24 @@
         "feedColor": "#7c9aff"
       },
       {
-        "title": "女子称在银鹭八宝粥中吃出绿色硬物 热度：4664446",
-        "link": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E7%A7%B0%E5%9C%A8%E9%93%B6%E9%B9%AD%E5%85%AB%E5%AE%9D%E7%B2%A5%E4%B8%AD%E5%90%83%E5%87%BA%E7%BB%BF%E8%89%B2%E7%A1%AC%E7%89%A9&sa=fyb_news&rsv_dl=fyb_news",
-        "summary": "",
-        "pubDate": "2026-12-19T00:01:33+08:00",
-        "author": "",
-        "feedTitle": "百度实时热点",
-        "feedName": "百度热搜",
-        "feedColor": "#7c9aff"
+        "title": " 不要温良地走入“模范亚裔”的陷阱 ",
+        "link": "https://www.huxiu.com/article/4914290.html?f=rss",
+        "summary": " 出品 | 虎嗅青年文化组作者 | 黄瓜汽水编辑 | 渣渣郡本文首发于虎嗅年轻内容公众号&ldquo;那個NG&rdquo;（ID：huxiu4youth）。在这里，我们呈现当下年轻人的面貌、故事和态度。在最新公布的监控视频里，人们终于看到了梁杰财遇袭的那几分钟。疲惫的他先是拉着地铁扶手拉伸了一会儿，随后三个青少年走向他，打掉了他的帽子，用肢体动作不断挑衅。他握住拳头挡在身体前面，试图保护自己，然后冲出了车厢。只有这个片段，能让我们看清楚几秒那张遗照上的脸。就在梁杰财彻底倒在地铁站台的时候，追下车施暴的两个男孩又返回了原来的车厢。三位青少年继续他们的夜晚，直到清晨6点半才回家。那是感恩节的前夜",
+        "pubDate": "2026-12-19T07:00:03+08:00",
+        "author": " 黄瓜汽水 ",
+        "feedTitle": " 虎嗅 ",
+        "feedName": "虎嗅",
+        "feedColor": "#c97cff"
       },
       {
-        "title": "广州全市发寒冷预警 热度：4753541",
-        "link": "https://www.baidu.com/s?wd=%E5%B9%BF%E5%B7%9E%E5%85%A8%E5%B8%82%E5%8F%91%E5%AF%92%E5%86%B7%E9%A2%84%E8%AD%A6&sa=fyb_news&rsv_dl=fyb_news",
-        "summary": "截至12月18日17时45分，广州全市均已发布寒冷预警信号，部分区升级为橙色预警。气象部门预计，19日起冷空气叠加降水，气温下降5～7℃；21日早晨迎来本轮降温最低值，北部地区仅2～4℃。",
-        "pubDate": "2026-12-19T00:01:33+08:00",
-        "author": "",
-        "feedTitle": "百度实时热点",
-        "feedName": "百度热搜",
-        "feedColor": "#7c9aff"
-      },
-      {
-        "title": "黄子韬徐艺洋儿子长这么高了 热度：5025433",
-        "link": "https://www.baidu.com/s?wd=%E9%BB%84%E5%AD%90%E9%9F%AC%E5%BE%90%E8%89%BA%E6%B4%8B%E5%84%BF%E5%AD%90%E9%95%BF%E8%BF%99%E4%B9%88%E9%AB%98%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
-        "summary": "12月17日晚，徐艺洋发视频晒和儿子“小豚”的牵手散步画面，配文“出门走走，脚步快一点，烦恼就跟不上了”。有网友感叹“居然这么高了，黄子韬徐艺洋儿子大长腿！”",
-        "pubDate": "2026-12-19T00:01:32+08:00",
-        "author": "",
-        "feedTitle": "百度实时热点",
-        "feedName": "百度热搜",
-        "feedColor": "#7c9aff"
-      },
-      {
-        "title": "鸠山由纪夫再次谢罪 热度：5223947",
-        "link": "https://www.baidu.com/s?wd=%E9%B8%A0%E5%B1%B1%E7%94%B1%E7%BA%AA%E5%A4%AB%E5%86%8D%E6%AC%A1%E8%B0%A2%E7%BD%AA&sa=fyb_news&rsv_dl=fyb_news",
-        "summary": "近日，日本前首相鸠山由纪夫就南京大屠杀事件再次表达谢罪。他表示，南京大屠杀那样的暴行绝对不可容忍，对于日军曾犯下的罪行，他想表达由衷的谢罪之意。",
-        "pubDate": "2026-12-19T00:01:32+08:00",
-        "author": "",
-        "feedTitle": "百度实时热点",
-        "feedName": "百度热搜",
-        "feedColor": "#7c9aff"
-      },
-      {
-        "title": "雪豹咬死多只羊后在众人目视下逃离 热度：5324563",
-        "link": "https://www.baidu.com/s?wd=%E9%9B%AA%E8%B1%B9%E5%92%AC%E6%AD%BB%E5%A4%9A%E5%8F%AA%E7%BE%8A%E5%90%8E%E5%9C%A8%E4%BC%97%E4%BA%BA%E7%9B%AE%E8%A7%86%E4%B8%8B%E9%80%83%E7%A6%BB&sa=fyb_news&rsv_dl=fyb_news",
-        "summary": "12月18日，新疆乌什县一只雪豹咬死多只羊后，在众人目视下吃饱离开。当地林业局工作人员称，近期已有数十只羊被雪豹咬死，已到场处置。雪豹疑似因冬寒下山捕食，无人员伤亡，目前正走保险程序理赔，将赔偿60%损失。",
-        "pubDate": "2026-12-19T00:01:32+08:00",
-        "author": "",
-        "feedTitle": "百度实时热点",
-        "feedName": "百度热搜",
-        "feedColor": "#7c9aff"
-      },
-      {
-        "title": "北海道附近海域地震 直播画面晃动 热度：5429972",
-        "link": "https://www.baidu.com/s?wd=%E5%8C%97%E6%B5%B7%E9%81%93%E9%99%84%E8%BF%91%E6%B5%B7%E5%9F%9F%E5%9C%B0%E9%9C%87+%E7%9B%B4%E6%92%AD%E7%94%BB%E9%9D%A2%E6%99%83%E5%8A%A8&sa=fyb_news&rsv_dl=fyb_news",
-        "summary": "日本当地时间18日21时55分左右，日本北海道附近海域发生7.2级地震。据悉，此次地震最大震感为震度5强，震源深度40千米，受此影响ANN直播画面镜头持续晃动。",
-        "pubDate": "2026-12-19T00:01:31+08:00",
-        "author": "",
-        "feedTitle": "百度实时热点",
-        "feedName": "百度热搜",
-        "feedColor": "#7c9aff"
-      },
-      {
-        "title": "游乐场多名男子隔玻璃亲吻美人鱼 热度：5525077",
-        "link": "https://www.baidu.com/s?wd=%E6%B8%B8%E4%B9%90%E5%9C%BA%E5%A4%9A%E5%90%8D%E7%94%B7%E5%AD%90%E9%9A%94%E7%8E%BB%E7%92%83%E4%BA%B2%E5%90%BB%E7%BE%8E%E4%BA%BA%E9%B1%BC&sa=fyb_news&rsv_dl=fyb_news",
-        "summary": "12月18日，沈阳一游乐场回应“多名男子隔玻璃亲吻美人鱼”称，系员工拍摄的搞笑段子，目前视频均已删除。沈北新区文旅部门表示将对此核查。此前12月17日，有网民发视频称，该游乐场内多名男子对正在表演的“美人鱼”做出隔玻璃亲吻等不雅行为，旁边还有儿童观看。",
-        "pubDate": "2026-12-19T00:01:31+08:00",
-        "author": "",
-        "feedTitle": "百度实时热点",
-        "feedName": "百度热搜",
-        "feedColor": "#7c9aff"
-      },
-      {
-        "title": "白虎宫百万为何被乌克兰警方带走 热度：5617835",
-        "link": "https://www.baidu.com/s?wd=%E7%99%BD%E8%99%8E%E5%AE%AB%E7%99%BE%E4%B8%87%E4%B8%BA%E4%BD%95%E8%A2%AB%E4%B9%8C%E5%85%8B%E5%85%B0%E8%AD%A6%E6%96%B9%E5%B8%A6%E8%B5%B0&sa=fyb_news&rsv_dl=fyb_news",
-        "summary": "12月17日，千万粉丝白虎“宫百万”的博主称已与动保组织达成和解。此前在12月5日，乌克兰警方将该白虎从私宅带走临时扣押，并就涉嫌虐待动物启动刑事调查。事件起因是当地调查指出其涉嫌在私人住宅非法圈养，且存在让虎舔刀、明显肥胖等争议。",
-        "pubDate": "2026-12-19T00:01:30+08:00",
-        "author": "",
-        "feedTitle": "百度实时热点",
-        "feedName": "百度热搜",
-        "feedColor": "#7c9aff"
+        "title": " Gemini 又上新了，人人可用的新模型再次刷新AI 斩杀线 ",
+        "link": "https://www.huxiu.com/article/4914796.html?f=rss",
+        "summary": " 本文来自微信公众号： APPSO ，作者：发现明日产品的，原文标题：《刚刚，Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线》看完前两天关于Gemini的爆料，我总算有点明白，为什么最近半年Gemini的崛起速度如此惊人。据《金融时报》报道，伴随着谷歌联合创始人谢尔盖·布林深度介入AI研发和算力分配，推动更多资源向Gemini倾斜。部分长期科研项目因此受到影响，Jeff Dean、Noam Shazeer等多位资深AI研究人员也在争议中相继离职。尽管谷歌内部经历着一场充满争议的变革，但外界感受到的，则是Gemini越来越快的迭代速度。距离上一款模型发布仅仅过去两天，就在刚刚，G",
+        "pubDate": "2026-12-19T06:31:52+08:00",
+        "author": " AppSo ",
+        "feedTitle": " 虎嗅 ",
+        "feedName": "虎嗅",
+        "feedColor": "#c97cff"
       },
       {
         "title": " 后工作时代的奇点已经到来，我们该如何穿越这最关键的十年 ",
@@ -1641,6 +1661,46 @@
         "feedColor": "#7cfff0"
       },
       {
+        "title": "流水线炮制虚假人设牟利，如何追责主播背后的MCN机构？",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-19/10751448.shtml",
+        "summary": "\n　　“离异独自带娃”、生活困顿、情感失意……直播间里，不少主播靠悲情身世博取粉丝同情。粉丝打赏、私下转账之后才发现，这些坎坷经历全是剧本。",
+        "pubDate": "2026-12-19T07:13:47+08:00",
+        "author": "",
+        "feedTitle": "中新网即时新闻",
+        "feedName": "中新网",
+        "feedColor": "#7cff7c"
+      },
+      {
+        "title": "俄外交部：日本开展新一轮军事化 将全面评估其新版安保文件",
+        "link": "https://www.chinanews.com.cn/gj/2026/12-19/10751447.shtml",
+        "summary": "\n　　中新社莫斯科12月18日电  俄罗斯外交部发言人扎哈罗娃18日在例行记者会上表示，俄方将对日本新版“安保三文件”进行仔细研究并作出全面评估，并在构建俄国防与安全体系时将其纳入考量。",
+        "pubDate": "2026-12-19T07:04:51+08:00",
+        "author": "",
+        "feedTitle": "中新网即时新闻",
+        "feedName": "中新网",
+        "feedColor": "#7cff7c"
+      },
+      {
+        "title": "今日考研！这份提示出门前必看",
+        "link": "https://www.chinanews.com.cn/edu/2026/12-19/10751446.shtml",
+        "summary": "\n今天起",
+        "pubDate": "2026-12-19T07:00:46+08:00",
+        "author": "",
+        "feedTitle": "中新网即时新闻",
+        "feedName": "中新网",
+        "feedColor": "#7cff7c"
+      },
+      {
+        "title": "首艘、首次、首台！本周多领域硬核成果上新",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751445.shtml",
+        "summary": "\n本周",
+        "pubDate": "2026-12-19T06:55:40+08:00",
+        "author": "",
+        "feedTitle": "中新网即时新闻",
+        "feedName": "中新网",
+        "feedColor": "#7cff7c"
+      },
+      {
         "title": "我国成功发射遥感五十号05星",
         "link": "https://www.chinanews.com.cn/gn/2026/12-19/10751444.shtml",
         "summary": "\n　　新华社太原12月19日电(李国利、李宸)12月19日1时12分，我国在太原卫星发射中心使用长征六号改运载火箭，成功将遥感五十号05星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。",
@@ -1799,50 +1859,20 @@
         "feedTitle": "中新网即时新闻",
         "feedName": "中新网",
         "feedColor": "#7cff7c"
-      },
-      {
-        "title": "平陆运河经济带“施工图”出炉 布局面向东盟产业链",
-        "link": "https://www.chinanews.com.cn/aseaninfo/2026/12-18/10751417.shtml",
-        "summary": "\n　　中新社南宁12月18日电  广西官方18日举行新闻发布会介绍，《平陆运河经济带建设“十五五”实施方案》已于11月30日印发实施。到2030年，平陆运河综合效益将充分释放，平陆运河经济带地区生产总值年均增速6.5%以上，进出口贸易总额年均增速8%左右。",
-        "pubDate": "2026-12-18T22:02:18+08:00",
-        "author": "",
-        "feedTitle": "中新网即时新闻",
-        "feedName": "中新网",
-        "feedColor": "#7cff7c"
-      },
-      {
-        "title": "寒潮来袭 长江干线部分航段实施临时交通管制",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-18/10751419.shtml",
-        "summary": "\n　　中新网武汉12月18日电 (武一力 汤倩玲 刘庆峰)记者从长江海事局获悉，受新一轮寒潮影响，截至18日19时，长江干线安庆、芜湖段因江面能见度不良实施临时交通管制，长江黄石、九江段协助实施临时交通组织。当前，客(汽)渡线停航共15条。",
-        "pubDate": "2026-12-18T22:02:10+08:00",
-        "author": "",
-        "feedTitle": "中新网即时新闻",
-        "feedName": "中新网",
-        "feedColor": "#7cff7c"
-      },
-      {
-        "title": "碧海银滩焕新 外伶仃岛小石嘴沙滩修复工程通过验收",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-18/10751418.shtml",
-        "summary": "\n　　中新网珠海12月18日电 (记者 蔡敏婕)广东珠海万山海洋开发试验区担杆镇外伶仃岛小石嘴沙滩修复工程近日通过验收并交付使用，退化岸线重新铺展为连片金色沙滩。",
-        "pubDate": "2026-12-18T22:02:10+08:00",
-        "author": "",
-        "feedTitle": "中新网即时新闻",
-        "feedName": "中新网",
-        "feedColor": "#7cff7c"
-      },
-      {
-        "title": "沁州黄、潞党参带动 山西长治推动特优农业提质增效",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-18/10751415.shtml",
-        "summary": "\n　　中新网太原12月18日电 (记者 李庭耀)“‘十五五’时期，长治将持续做强潞党参、沁州黄小米两大特优产业，同步带动杂粮、中药材、果蔬等特色产业协同发展，推动特优农业提质增效、一二三产深度融合，加快实现农业农村现代化。”山西省长治市委常委、副市长庞明明18日表示。",
-        "pubDate": "2026-12-18T22:01:20+08:00",
-        "author": "",
-        "feedTitle": "中新网即时新闻",
-        "feedName": "中新网",
-        "feedColor": "#7cff7c"
       }
     ],
     "finance": [],
     "tech": [
+      {
+        "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+        "link": "https://openai.com/index/human-oversight-of-ai-research",
+        "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+        "pubDate": "2026-12-18T11:30:00+00:00",
+        "author": "",
+        "feedTitle": "OpenAI News",
+        "feedName": "OPENAI",
+        "feedColor": "#7cff7c"
+      },
       {
         "title": "How we built Intelligent UI in ChatGPT",
         "link": "https://openai.com/index/how-we-built-intelligent-ui",
@@ -1858,6 +1888,16 @@
         "link": "https://openai.com/index/introducing-gpt-live-1-2",
         "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
         "pubDate": "2026-12-18T08:00:00+00:00",
+        "author": "",
+        "feedTitle": "OpenAI News",
+        "feedName": "OPENAI",
+        "feedColor": "#7cff7c"
+      },
+      {
+        "title": "From better models to faster inference with Etched",
+        "link": "https://openai.com/index/faster-inference-with-etched",
+        "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+        "pubDate": "2026-12-18T00:00:00+00:00",
         "author": "",
         "feedTitle": "OpenAI News",
         "feedName": "OPENAI",
@@ -1914,9 +1954,9 @@
         "feedColor": "#7cff7c"
       },
       {
-        "title": "The judgement bubble",
-        "link": "https://openai.com/index/the-judgement-bubble",
-        "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+        "title": "Dynamic Weird Machine Programming",
+        "link": "https://openai.com/index/dynamic-weird-machine-programming",
+        "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
         "pubDate": "2026-12-15T18:00:00+00:00",
         "author": "",
         "feedTitle": "OpenAI News",
@@ -1924,9 +1964,9 @@
         "feedColor": "#7cff7c"
       },
       {
-        "title": "Dynamic Weird Machine Programming",
-        "link": "https://openai.com/index/dynamic-weird-machine-programming",
-        "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+        "title": "The judgement bubble",
+        "link": "https://openai.com/index/the-judgement-bubble",
+        "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
         "pubDate": "2026-12-15T18:00:00+00:00",
         "author": "",
         "feedTitle": "OpenAI News",
@@ -1994,6 +2034,16 @@
         "feedColor": "#7cff7c"
       },
       {
+        "title": "How teams across MIXI build software with Codex",
+        "link": "https://openai.com/business/customer-stories/mixi-codex",
+        "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+        "pubDate": "2026-12-14T00:00:00+00:00",
+        "author": "",
+        "feedTitle": "OpenAI News",
+        "feedName": "OPENAI",
+        "feedColor": "#7cff7c"
+      },
+      {
         "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
         "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
         "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
@@ -2014,34 +2064,24 @@
         "feedColor": "#7cff7c"
       },
       {
-        "title": "How teams across MIXI build software with Codex",
-        "link": "https://openai.com/business/customer-stories/mixi-codex",
-        "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-        "pubDate": "2026-12-14T00:00:00+00:00",
-        "author": "",
-        "feedTitle": "OpenAI News",
-        "feedName": "OPENAI",
-        "feedColor": "#7cff7c"
+        "title": " 不要温良地走入“模范亚裔”的陷阱 ",
+        "link": "https://www.huxiu.com/article/4914290.html?f=rss",
+        "summary": " 出品 | 虎嗅青年文化组作者 | 黄瓜汽水编辑 | 渣渣郡本文首发于虎嗅年轻内容公众号&ldquo;那個NG&rdquo;（ID：huxiu4youth）。在这里，我们呈现当下年轻人的面貌、故事和态度。在最新公布的监控视频里，人们终于看到了梁杰财遇袭的那几分钟。疲惫的他先是拉着地铁扶手拉伸了一会儿，随后三个青少年走向他，打掉了他的帽子，用肢体动作不断挑衅。他握住拳头挡在身体前面，试图保护自己，然后冲出了车厢。只有这个片段，能让我们看清楚几秒那张遗照上的脸。就在梁杰财彻底倒在地铁站台的时候，追下车施暴的两个男孩又返回了原来的车厢。三位青少年继续他们的夜晚，直到清晨6点半才回家。那是感恩节的前夜",
+        "pubDate": "2026-12-19T07:00:03+08:00",
+        "author": " 黄瓜汽水 ",
+        "feedTitle": " 虎嗅 ",
+        "feedName": "虎嗅",
+        "feedColor": "#c97cff"
       },
       {
-        "title": "Introducing GPT‑6.3 Astra",
-        "link": "https://openai.com/index/introducing-gpt-6-3-astra",
-        "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-        "pubDate": "2026-12-11T19:00:00+00:00",
-        "author": "",
-        "feedTitle": "OpenAI News",
-        "feedName": "OPENAI",
-        "feedColor": "#7cff7c"
-      },
-      {
-        "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-        "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-        "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-        "pubDate": "2026-12-11T00:00:00+00:00",
-        "author": "",
-        "feedTitle": "OpenAI News",
-        "feedName": "OPENAI",
-        "feedColor": "#7cff7c"
+        "title": " Gemini 又上新了，人人可用的新模型再次刷新AI 斩杀线 ",
+        "link": "https://www.huxiu.com/article/4914796.html?f=rss",
+        "summary": " 本文来自微信公众号： APPSO ，作者：发现明日产品的，原文标题：《刚刚，Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线》看完前两天关于Gemini的爆料，我总算有点明白，为什么最近半年Gemini的崛起速度如此惊人。据《金融时报》报道，伴随着谷歌联合创始人谢尔盖·布林深度介入AI研发和算力分配，推动更多资源向Gemini倾斜。部分长期科研项目因此受到影响，Jeff Dean、Noam Shazeer等多位资深AI研究人员也在争议中相继离职。尽管谷歌内部经历着一场充满争议的变革，但外界感受到的，则是Gemini越来越快的迭代速度。距离上一款模型发布仅仅过去两天，就在刚刚，G",
+        "pubDate": "2026-12-19T06:31:52+08:00",
+        "author": " AppSo ",
+        "feedTitle": " 虎嗅 ",
+        "feedName": "虎嗅",
+        "feedColor": "#c97cff"
       },
       {
         "title": " 后工作时代的奇点已经到来，我们该如何穿越这最关键的十年 ",
@@ -2274,6 +2314,56 @@
         "feedColor": "#7cfff0"
       },
       {
+        "title": "可以同时听、说、看！OpenAI GPT-Live-1.2 语音模型深夜炸场",
+        "link": "https://www.ithome.com/1/044/346.htm",
+        "summary": "IT之家 12 月 19 日消息，北京时间今天（19 日）凌晨，OpenAI 正式推出 GPT-Live-1.2，这是 OpenAI 迄今最智能、声音最自然的语音模型，原生支持全双工视频。借助 GPT‑Live‑1.2，ChatGPT 可以同时听、说、看，与用户一来一往地自然交流，延续在早期 GPT‑Live 模型上熟悉的对话体验。实时视频特别适合提供分步指导、根据画面给出反馈，以及翻译书面文字。例如，你可以把摄像头对准正在组装的家具，每一步都能获得实时提示；也可以在出国旅行时翻译路牌上的文字。ChatGPT 能看到什么，始终由用户掌控。只有当开启实时视频、就身边的事物提问时，摄像头才会启用。",
+        "pubDate": "2026-12-18T17:00:45+00:00",
+        "author": "",
+        "feedTitle": "IT之家",
+        "feedName": "IT之家",
+        "feedColor": "#7c9aff"
+      },
+      {
+        "title": "OpenAI 内部自曝：AI 搞科研开始“自作主张”，一半关键操作根本不告诉人类",
+        "link": "https://www.ithome.com/1/044/347.htm",
+        "summary": "IT之家 12 月 19 日消息，OpenAI 昨日（12 月 18 日）发布博文，报告称公司内部的 AI 智能体正越来越多地替研究人员“拿主意”，而且不少关键决策并未告知人类。IT之家附上相关截图如下：研究分析了 4 月 1 日至 11 月 30 日期间的 15 万个内部上下文窗口。结果显示，剔除批量工作流后，Codex 做出的研究设计决策在 4 月至 11 月增长 16 倍，同期流量只增长 8 倍。研究人员的对话中，有 20% 至少包含一项由智能体主导的设计决策。部分决策影响不小。在一个案例中，智能体擅自删除了预训练数据集中的全部多模态数据。在另一个案例中，它改动了强化学习训练的奖励形态。",
+        "pubDate": "2026-12-18T22:54:36+00:00",
+        "author": "",
+        "feedTitle": "IT之家",
+        "feedName": "IT之家",
+        "feedColor": "#7c9aff"
+      },
+      {
+        "title": "因审核工作积压，Valve 叫停 Steam 平台第三方游戏试玩活动申请",
+        "link": "https://www.ithome.com/1/044/350.htm",
+        "summary": "IT之家 12 月 19 日消息，Valve 上月底宣布取消原定于 2027 年 2 月举办的 Steam 新品节（Steam Next Fest）。然而，历史上新品节一直是中小型开发商展示作品、吸引玩家关注的重要渠道，Valve 此举导致许多团队不得不紧急调整游戏宣传和营销计划，也有部分团队选择另辟蹊径，自行向 Steam 平台申报举行第三方活动。对此，Valve 今天（12 月 19 日）更新平台政策，称第三方组织者提交的“试玩主题”活动申请同样不会获得批准。Valve 在 Steamworks 官方公告中解释称，取消 2027 年 2 月新品节后，公司收到了大量第三方活动申请，希望在相近",
+        "pubDate": "2026-12-18T22:54:11+00:00",
+        "author": "",
+        "feedTitle": "IT之家",
+        "feedName": "IT之家",
+        "feedColor": "#7c9aff"
+      },
+      {
+        "title": "股价暴涨 12% 创新高：Anthropic 市值冲破 2 万亿美元，跻身全球第七大上市公司",
+        "link": "https://www.ithome.com/1/044/349.htm",
+        "summary": "IT之家 12 月 19 日消息，AI 公司 Anthropic 股价本周五股价收盘上涨 12%，市值首次突破 2 万亿美元（IT之家注：现汇率约合 13.43 万亿元人民币）大关。这也是其股价连续六天上涨后的结果。在美国东部时间 12 月 18 日周五 16 点（北京时间 12 月 19 日凌晨 5 点）美股收盘后，Anthropic 股价报收 155.07 美元（现汇率约合 1,041 元人民币）创新高，涨幅 12.78%。这是该公司上市以来第二大单日涨幅，上市以来最大单日涨幅是 11 月 30 日的 15.86%。市值达到 2.03 万亿美元（现汇率约合 13.63 万亿元人民币），这也",
+        "pubDate": "2026-12-18T22:43:42+00:00",
+        "author": "",
+        "feedTitle": "IT之家",
+        "feedName": "IT之家",
+        "feedColor": "#7c9aff"
+      },
+      {
+        "title": "新兴勒索团伙 n0n 声称窃取亚马逊超 1.02 亿条数据，要求公司一周内支付赎金",
+        "link": "https://www.ithome.com/1/044/348.htm",
+        "summary": "IT之家 12 月 19 日消息，据外媒 Cybernews 报道，新兴勒索软件团伙 n0n 近日将亚马逊列入其暗网数据泄露网站，声称窃取了超过 1.02 亿条与亚马逊购物、第三方卖家及音乐服务相关的数据记录。具体来看，n0n 声称从亚马逊窃取了超过 9,600 万条 2021 年 3 月的“流媒体购物受众”记录、超过 86.8 万条 2019 至 2020 年的“第三方市场卖家受众”记录、1 条“卖家受众背景信息”记录，以及超过 520 万条 2022 年 10 月的“Amazon Music 受众”记录。上述数据合计超过 1.02 亿条。按照 n0n 一贯的做法，该团伙并未公开披露被盗数据",
+        "pubDate": "2026-12-18T22:42:41+00:00",
+        "author": "",
+        "feedTitle": "IT之家",
+        "feedName": "IT之家",
+        "feedColor": "#7c9aff"
+      },
+      {
         "title": "谷歌发布 Gemini Helium 模型：比 Hydrogen 更快更省，xhigh 编程速度最快达 2 倍",
         "link": "https://www.ithome.com/1/044/345.htm",
         "summary": "IT之家 12 月 19 日消息，谷歌推出 Gemini Helium 模型，主打高并发工作流、并行子智能体、日常复杂任务提供顶级智能水平，同时兼顾速度与效率。该模型定价与上下文配置如下：输入：每百万 Tokens 1.5 美元（IT之家注：现汇率约合 10.1 元人民币）输出：每百万 Tokens 7.5 美元（现汇率约合 50.3 元人民币）Gemini Helium 拥有 100 万 Tokens 的上下文窗口。与上一代 Gemini Hydrogen 相比，Helium 性能更强、延迟更低、成本更优：在默认思考档位下，Helium 达到了 Hydrogen 的最高智能评分，同时输出 T",
@@ -2418,56 +2508,6 @@
         "link": "https://www.ithome.com/1/044/327.htm",
         "summary": "IT之家 12 月 18 日消息，Linux Mint 团队今日正式宣布，Linux Mint 27 “Adrien”稳定版正式发布。该版本属于长期支持（LTS）版本，官方承诺提供安全更新至 2031 年。Linux Mint 27 基于 Ubuntu 26.04，采用 Linux Kernel 7.0 内核，提供 Cinnamon、MATE 和 Xfce 三种桌面版本。此次更新还带来了多款新应用、桌面环境改进以及安装程序升级。在桌面环境方面，Linux Mint 27 搭载 Cinnamon 6.8，官方称该版本是 Cinnamon 迄今规模较大的一次更新。Wayland 支持不再标记为实验",
         "pubDate": "2026-12-18T13:53:42+00:00",
-        "author": "",
-        "feedTitle": "IT之家",
-        "feedName": "IT之家",
-        "feedColor": "#7c9aff"
-      },
-      {
-        "title": "TCL：2026 年 Token 消耗量超 14 万亿，AI 设计的首款显示器面板已发布",
-        "link": "https://www.ithome.com/1/044/322.htm",
-        "summary": "IT之家 12 月 18 日消息，2026 TCL 全球技术创新大会（TIC2026）今日在广州举办。TCL 披露，目前已上线超 1 万个 AI Agent，实现全流程 AI 渗透率超 30%，培养约 2000 名 AI 人才，2026 年 Token 消耗量超过 14 万亿。2023 年至 2025 年，TCL 通过 AI 应用累计创造综合效益超过 25 亿元，预计 2026 年全年将达到 20 亿元。据介绍，基于星智 X-Intelligence 大模型，TCL 华星推出全球首款显示研发设计全流程硅基员工，实现从需求分析、方案解码、自动设计到仿真验证的全流程自动化。由该硅基员工设计的首款显",
-        "pubDate": "2026-12-18T13:36:55+00:00",
-        "author": "",
-        "feedTitle": "IT之家",
-        "feedName": "IT之家",
-        "feedColor": "#7c9aff"
-      },
-      {
-        "title": "张雪：明年欧洲多个赛车强国的优秀车队，都选择张雪机车作为赛车",
-        "link": "https://www.ithome.com/1/044/321.htm",
-        "summary": "IT之家 12 月 18 日消息，张雪机车创始人张雪 12 月 17 日晚更新社媒，他透露欧洲好几个赛车强国的优秀车队都选择了张雪机车作为明年的赛车。张雪在视频中表示，现在欧洲好几个赛车强国的优秀车队，都选择张雪机车作为明年的赛车，曼岛 TT 赛事也有车队选用张雪机车。我们赢了以后，欧美人原本确实很高傲，现在他们也会服。张雪还强调，只要证明了自己的实力，欧美也会认可我们、选择我们。IT之家注意到，2026 世界超级摩托车锦标赛（WSBK） 10 月 18 日在西班牙站迎来赛季收官日，中国摩托车制造商“张雪机车”车手瓦伦丁 · 德比斯以该组别年度车手亚军的成绩结束本赛季征程，“张雪机车”锁定制造",
-        "pubDate": "2026-12-18T13:28:26+00:00",
-        "author": "",
-        "feedTitle": "IT之家",
-        "feedName": "IT之家",
-        "feedColor": "#7c9aff"
-      },
-      {
-        "title": "PEL 回应《和平精英》刺激杯开票异常：系游戏接口繁忙所致，完成游戏账号绑定即可正常购票",
-        "link": "https://www.ithome.com/1/044/320.htm",
-        "summary": "IT之家 12 月 18 日消息，2026 和平精英刺激杯总决赛暨年度荣誉颁发盛典于今日 14 时正式开票。开票后，部分用户在购票过程中遇到异常提示，页面显示需要满足游戏等级及活跃度要求才能购票。对此，PEL 和平精英职业联赛联盟发布说明称，经核查，上述提示是由于同一时间购票人数较多、游戏接口繁忙所致。票务平台在接口请求失败后，返回了错误的提示文本。PEL 表示，本次购票不设任何游戏等级、活跃度等限制，所有用户完成游戏账号绑定后，均可按照票务平台流程正常购票。对于此次异常提示给用户带来的困扰，PEL 和平精英职业联赛联盟表示歉意，并感谢用户的支持与理解。IT之家注：PEL 即和平精英职业联赛（",
-        "pubDate": "2026-12-18T13:27:53+00:00",
-        "author": "",
-        "feedTitle": "IT之家",
-        "feedName": "IT之家",
-        "feedColor": "#7c9aff"
-      },
-      {
-        "title": "OPPO：国内搭载 OPPO 闪充专利技术的汽车已超 4000 万辆，呈阶梯式快速增长态势",
-        "link": "https://www.ithome.com/1/044/319.htm",
-        "summary": "IT之家 12 月 18 日消息，OPPO 闪充生态大会今日在东莞滨海湾举行。IT之家获悉，截至 2026 年 12 月，国内搭载 OPPO 闪充专利技术的汽车已超 4000 万辆。官方称该数据呈阶梯式快速增长态势，并有望在中国车企出海、海外头部车企标配的带动下，迎来更强劲的发展势头。OPPO 闪充生态项目负责人郑毅成表示：“自 2018 年以来，OPPO 累计向 60 余家优秀企业开放闪充授权，覆盖家居、车载、办公等场景，其中车载场景是闪充生态规模化落地的重要支点之一。”延伸阅读VOOC 闪充技术自 2014 年商用；2020 年 OPPO 将 SUPERVOOC 超级闪充与 AIRVOOC",
-        "pubDate": "2026-12-18T13:14:40+00:00",
-        "author": "",
-        "feedTitle": "IT之家",
-        "feedName": "IT之家",
-        "feedColor": "#7c9aff"
-      },
-      {
-        "title": "《暮光之城》五部电影无删剪登陆中国内地，2027 年 1 月 13 日起接力上映",
-        "link": "https://www.ithome.com/1/044/318.htm",
-        "summary": "IT之家 12 月 18 日消息，经典奇幻电影《暮光之城》系列正式官宣中国内地，五部影片将于 2027 年 1 月起陆续登陆内地院线，分别于 1 月 13 日、14 日、15 日、21 日和 22 日上映。此次上映版本均为无删剪版，其中首部影片《暮光之城（20 周年重逢版）》还将在正片开篇加入约 5 分钟的主创圆桌访谈。IT之家汇总如下：《暮光之城（20 周年重逢版）》2027 年 1 月 13 日上映；《暮光之城：新月》1 月 14 日上映；《暮光之城：月食》1 月 15 日上映；《暮光之城：破晓（上）》1 月 21 日上映；《暮光之城：破晓（下）》1 月 22 日上映。其中，《暮光之城：新",
-        "pubDate": "2026-12-18T13:13:25+00:00",
         "author": "",
         "feedTitle": "IT之家",
         "feedName": "IT之家",
@@ -3499,200 +3539,200 @@
         "feedColor": "#c97cff"
       },
       {
-        "title": "中国电影博物馆：《沙丘3》点映场次取消，将为已购票观众办理退票",
-        "link": "https://www.jiemian.com/article/15465452.html",
-        "summary": "",
-        "pubDate": "2026-12-19T00:02:09+08:00",
+        "title": "武汉出台住房公积金贷款还款纾困政策",
+        "link": "https://www.jiemian.com/article/15465659.html",
+        "summary": "12月18日，武汉住房公积金管理中心发布通知，自2026年12月21日起实施住房公积金贷款还款纾困政策，有效期5年。政策面向因失业、收入下降等原因导致还款能力下降、但有良好还款意愿的公积金贷款借款人（含共同借款人），提供贷款展期、延迟还本、代际互助还款三类服务。申请三类业务均需提供对应失业或收入下降证明，且贷款当前无欠息、罚息等逾期记录。",
+        "pubDate": "2026-12-19T07:24:00+08:00",
         "author": "jianli@jiemian.com(界面快报)",
         "feedTitle": "界面rss订阅",
         "feedName": "界面新闻",
         "feedColor": "#ff7cd4"
       },
       {
-        "title": "海航控股：拟14.08亿元受让海航货运30%股权",
-        "link": "https://www.jiemian.com/article/15465441.html",
+        "title": "新型轮式装甲车运抵日本冲绳县宫古岛",
+        "link": "https://www.jiemian.com/article/15465657.html",
         "summary": "",
-        "pubDate": "2026-12-18T23:57:03+08:00",
+        "pubDate": "2026-12-19T07:22:02+08:00",
         "author": "jianli@jiemian.com(界面快报)",
         "feedTitle": "界面rss订阅",
         "feedName": "界面新闻",
         "feedColor": "#ff7cd4"
       },
       {
-        "title": "美股冲高，三大指数均涨超1%",
-        "link": "https://www.jiemian.com/article/15465428.html",
-        "summary": "",
-        "pubDate": "2026-12-18T23:51:15+08:00",
+        "title": "美联邦法院判处美医保巨头高管被害案凶手35年零5个月监禁",
+        "link": "https://www.jiemian.com/article/15465649.html",
+        "summary": "当地时间12月18日，因杀害美医保巨头美国联合健康保险首席执行官布赖恩·汤普森，现年28岁的路易吉·曼吉奥内被美国联邦法院判处35年零5个月监禁。这一刑期超过联邦量刑指南规定的范围，但低于检方要求的终身监禁。\n曼吉奥内于今年8月就联邦层面的跟踪致人死亡相关指控认罪，并于当天的量刑听证会上向汤普森家属道歉。此外，曼吉奥内仍面临纽约州检方提出的谋杀罪指控，相关案件定于2027年2月开庭审理。若罪名成立，他可能面临25年至终身监禁。（央视新闻）",
+        "pubDate": "2026-12-19T07:21:24+08:00",
         "author": "jianli@jiemian.com(界面快报)",
         "feedTitle": "界面rss订阅",
         "feedName": "界面新闻",
         "feedColor": "#ff7cd4"
       },
       {
-        "title": "千岛群岛附近海域发生7.0级地震，俄罗斯发布海啸警报",
-        "link": "https://www.jiemian.com/article/15465419.html",
-        "summary": "",
-        "pubDate": "2026-12-18T23:48:35+08:00",
+        "title": "海航控股：拟向大新华航空购买4台CFM56-7B型飞机发动机",
+        "link": "https://www.jiemian.com/article/15465647.html",
+        "summary": "海航控股12月18日晚间公告，公司拟向大新华航空有限公司购买4台CFM56-7B型飞机发动机，含税交易总金额为26,006.01万元人民币。本次交易构成关联交易，但不构成《上市公司重大资产重组管理办法》规定的重大资产重组。",
+        "pubDate": "2026-12-19T07:20:08+08:00",
         "author": "jianli@jiemian.com(界面快报)",
         "feedTitle": "界面rss订阅",
         "feedName": "界面新闻",
         "feedColor": "#ff7cd4"
       },
       {
-        "title": "美光科技、闪迪双双跌超11%",
-        "link": "https://www.jiemian.com/article/15465411.html",
-        "summary": "",
-        "pubDate": "2026-12-18T23:47:27+08:00",
+        "title": "谷歌正式推出Gemini Helium",
+        "link": "https://www.jiemian.com/article/15465638.html",
+        "summary": "当地时间12月18日，谷歌正式推出Gemini Helium。据介绍，Helium擅长端到端处理定点代码修改、Bug修复、后端Pull Request、UI迭代以及代码库排查。Helium的定价为每百万输入token 1.50美元，每百万输出token 7.50美元，支持100万token的上下文窗口。即日起，它将在Gemini API、Google AI Studio、Google Antigravity、Gemini企业版、Gemini应用中全面上线，并面向Google AI Pro和Ultra订阅用户在Google搜索的AI Mode中推出。",
+        "pubDate": "2026-12-19T07:18:55+08:00",
         "author": "jianli@jiemian.com(界面快报)",
         "feedTitle": "界面rss订阅",
         "feedName": "界面新闻",
         "feedColor": "#ff7cd4"
       },
       {
-        "title": "以色列总理称以军将在加沙保持“最强有力的部署”",
-        "link": "https://www.jiemian.com/article/15465404.html",
-        "summary": "",
-        "pubDate": "2026-12-18T23:46:30+08:00",
+        "title": "卢放已出任东风本田董事长",
+        "link": "https://www.jiemian.com/article/15465634.html",
+        "summary": "12月18日，据东风本田消息，卢放已出任东风本田董事长。18日，东风本田汽车有限公司六届八次董事会、东风本田汽车有限公司一届六次股东会、东风本田汽车销售有限公司二届六次董事会在武汉召开。公司董事长卢放主持会议。依据公司章程，会议审议了第七届董事会成员候选人议案，并表决通过。面向2027年，股东双方将持续加大支持力度。",
+        "pubDate": "2026-12-19T07:12:59+08:00",
         "author": "jianli@jiemian.com(界面快报)",
         "feedTitle": "界面rss订阅",
         "feedName": "界面新闻",
         "feedColor": "#ff7cd4"
       },
       {
-        "title": "塞尔维亚军工厂爆炸事故遇难人数上升至16人",
-        "link": "https://www.jiemian.com/article/15465403.html",
-        "summary": "",
-        "pubDate": "2026-12-18T23:44:45+08:00",
+        "title": "海航控股：子公司拟向香港航空购买3架A330-300型飞机",
+        "link": "https://www.jiemian.com/article/15465631.html",
+        "summary": "海航控股12月18日晚间公告，公司全资子公司海口云琛飞机租赁有限公司拟向香港航空有限公司购买3架A330-300型飞机，交易总金额约11,847.18万美元。本次交易构成关联交易，但不构成重大资产重组。",
+        "pubDate": "2026-12-19T07:04:42+08:00",
         "author": "jianli@jiemian.com(界面快报)",
         "feedTitle": "界面rss订阅",
         "feedName": "界面新闻",
         "feedColor": "#ff7cd4"
       },
       {
-        "title": "Anthropic：Claude Mythos 5.2和Claude Fable 5.2错误率上升，已部署修复方案",
-        "link": "https://www.jiemian.com/article/15465402.html",
-        "summary": "",
-        "pubDate": "2026-12-18T23:44:04+08:00",
-        "author": "jianli@jiemian.com(界面快报)",
-        "feedTitle": "界面rss订阅",
-        "feedName": "界面新闻",
-        "feedColor": "#ff7cd4"
-      },
-      {
-        "title": "因遇袭交通中断的克里米亚大桥部分恢复通行",
-        "link": "https://www.jiemian.com/article/15465396.html",
-        "summary": "",
-        "pubDate": "2026-12-18T23:36:14+08:00",
-        "author": "jianli@jiemian.com(界面快报)",
-        "feedTitle": "界面rss订阅",
-        "feedName": "界面新闻",
-        "feedColor": "#ff7cd4"
-      },
-      {
-        "title": "俄外交部批评欧盟新一轮对俄制裁措施",
-        "link": "https://www.jiemian.com/article/15465390.html",
-        "summary": "",
-        "pubDate": "2026-12-18T23:31:26+08:00",
-        "author": "jianli@jiemian.com(界面快报)",
-        "feedTitle": "界面rss订阅",
-        "feedName": "界面新闻",
-        "feedColor": "#ff7cd4"
-      },
-      {
-        "title": "道琼斯指数涨幅扩大至1%",
-        "link": "https://www.jiemian.com/article/15465388.html",
-        "summary": "",
-        "pubDate": "2026-12-18T23:27:40+08:00",
-        "author": "jianli@jiemian.com(界面快报)",
-        "feedTitle": "界面rss订阅",
-        "feedName": "界面新闻",
-        "feedColor": "#ff7cd4"
-      },
-      {
-        "title": "布伦特原油期货涨幅扩大至1%",
-        "link": "https://www.jiemian.com/article/15465385.html",
-        "summary": "",
-        "pubDate": "2026-12-18T23:26:07+08:00",
-        "author": "jianli@jiemian.com(界面快报)",
-        "feedTitle": "界面rss订阅",
-        "feedName": "界面新闻",
-        "feedColor": "#ff7cd4"
-      },
-      {
-        "title": "深交所上市委：柳鑫股份首发获通过",
-        "link": "https://www.jiemian.com/article/15465379.html",
-        "summary": "",
-        "pubDate": "2026-12-18T23:25:22+08:00",
-        "author": "jianli@jiemian.com(界面快报)",
-        "feedTitle": "界面rss订阅",
-        "feedName": "界面新闻",
-        "feedColor": "#ff7cd4"
-      },
-      {
-        "title": "胡塞武装称打击沙特多个能源及军事目标",
-        "link": "https://www.jiemian.com/article/15465377.html",
-        "summary": "",
-        "pubDate": "2026-12-18T23:18:53+08:00",
-        "author": "jianli@jiemian.com(界面快报)",
-        "feedTitle": "界面rss订阅",
-        "feedName": "界面新闻",
-        "feedColor": "#ff7cd4"
-      },
-      {
-        "title": "小马智行：欧洲首个商业化Robotaxi服务车队累计运营里程已超过20万公里",
-        "link": "https://www.jiemian.com/article/15465370.html",
-        "summary": "12月18日，界面新闻获悉，小马智行今年4月与Verne、Uber在克罗地亚首都萨格勒布推出欧洲首个商业化Robotaxi服务，截至10月底，车队累计运营里程已超过20万公里。小马智行与Verne计划于2027年推出付费全无人驾驶出行服务，服务范围将逐步扩展至萨格勒布超400公里的道路。（界面新闻记者 张熹珑）",
-        "pubDate": "2026-12-18T23:10:54+08:00",
+        "title": "古巴外长：古巴不对美构成威胁，愿通过对话解决分歧",
+        "link": "https://www.jiemian.com/article/15465629.html",
+        "summary": "当地时间12月18日，古巴外长罗德里格斯在社交媒体上表示，古巴愿意通过严肃、负责、相互尊重的对话，解决古巴与美国之间的双边分歧。他表示，古巴不干涉美国内政，也不接受美国干预古巴内政。罗德里格斯表示，正如国际法和《联合国宪章》所承认的，古巴有权作为独立国家存在，拥有完整的主权，不接受外国干涉，享有充分的自决权。（央视新闻）",
+        "pubDate": "2026-12-19T07:02:37+08:00",
         "author": "jianli@jiemian.com(界面)",
         "feedTitle": "界面rss订阅",
         "feedName": "界面新闻",
         "feedColor": "#ff7cd4"
       },
       {
-        "title": "美光科技、闪迪跌超10%",
-        "link": "https://www.jiemian.com/article/15465366.html",
-        "summary": "",
-        "pubDate": "2026-12-18T23:07:53+08:00",
+        "title": "电影《复仇者联盟5》内地票房破5亿",
+        "link": "https://www.jiemian.com/article/15465625.html",
+        "summary": "据灯塔专业版实时数据，截至12月19日0时0分，影片《复仇者联盟5》票房突破5亿元。",
+        "pubDate": "2026-12-19T07:01:56+08:00",
         "author": "jianli@jiemian.com(界面快报)",
         "feedTitle": "界面rss订阅",
         "feedName": "界面新闻",
         "feedColor": "#ff7cd4"
       },
       {
-        "title": "哥伦比亚首都发生爆炸袭击，致1死4伤",
-        "link": "https://www.jiemian.com/article/15465361.html",
-        "summary": "",
-        "pubDate": "2026-12-18T23:05:31+08:00",
+        "title": "中方对联合国安理会不延长驻黎巴嫩部队授权深表遗憾",
+        "link": "https://www.jiemian.com/article/15465623.html",
+        "summary": "中国常驻联合国副代表孙磊12月18日在安理会表决联合国驻黎巴嫩临时部队（联黎部队）过渡安排决议草案后作解释性发言，对安理会不能就延长该部队授权达成一致深表遗憾。孙磊说，中方对刚刚付诸表决的决议草案投了弃权票。这体现了中方在黎巴嫩问题上的一贯立场和负责任态度。多年来，联黎部队为黎巴嫩南部和平稳定作出了重要贡献。去年，安理会通过第2790号决议，决定最后一次延长联黎部队授权至今年底。此后，黎南部局势发生重大变化，黎政府明确要求延长联黎部队授权。这是当前形势下维护局势稳定最可行、最有效的选项。这一请求正当合理，得到了包括中方在内的许多安理会成员的支持，但安理会最终无法达成一致，中方对此深表遗憾。（央",
+        "pubDate": "2026-12-19T07:00:56+08:00",
+        "author": "jianli@jiemian.com(界面)",
+        "feedTitle": "界面rss订阅",
+        "feedName": "界面新闻",
+        "feedColor": "#ff7cd4"
+      },
+      {
+        "title": "大风+冰冻+低温+暴雪，中央气象台四预警齐发",
+        "link": "https://www.jiemian.com/article/15465618.html",
+        "summary": "12月19日06时，中央气象台发布四预警。",
+        "pubDate": "2026-12-19T06:59:55+08:00",
         "author": "jianli@jiemian.com(界面快报)",
         "feedTitle": "界面rss订阅",
         "feedName": "界面新闻",
         "feedColor": "#ff7cd4"
       },
       {
-        "title": "日本政府通过新版“安保三文件”，中国外交部回应",
-        "link": "https://www.jiemian.com/article/15465343.html",
-        "summary": "严重背离日方承诺的“专守防卫”原则，严重违背日方应遵守的国际义务，严重挑战战后国际秩序，严重威胁地区和平稳定。",
-        "pubDate": "2026-12-18T23:00:08+08:00",
-        "author": "jianli@jiemian.com(陈升龙)",
-        "feedTitle": "界面rss订阅",
-        "feedName": "界面新闻",
-        "feedColor": "#ff7cd4"
-      },
-      {
-        "title": "伊拉克总理：将不再允许民兵武装派别独立存在",
-        "link": "https://www.jiemian.com/article/15465337.html",
-        "summary": "",
-        "pubDate": "2026-12-18T22:53:02+08:00",
+        "title": "以方消息称埃森科特将给哈马斯四个月时间解除武装",
+        "link": "https://www.jiemian.com/article/15465614.html",
+        "summary": "据以色列方面12月18日消息，以总理埃森科特当天表示，以方计划给巴勒斯坦伊斯兰抵抗运动（哈马斯）四个月的时间解除武装，否则，以色列国防军将发起一场大规模军事行动，其中可能包括重新占领加沙城。（央视新闻）",
+        "pubDate": "2026-12-19T06:55:37+08:00",
         "author": "jianli@jiemian.com(界面快报)",
         "feedTitle": "界面rss订阅",
         "feedName": "界面新闻",
         "feedColor": "#ff7cd4"
       },
       {
-        "title": "多部门增加调拨5万件中央救灾物资，支持皖鄂湘低温雨雪冰冻救灾救助工作",
-        "link": "https://www.jiemian.com/article/15465326.html",
-        "summary": "12月18日，国家防灾减灾救灾委员会办公室、应急管理部针对新一轮雨雪冰冻天气影响，在前期调拨1.5万件中央救灾物资基础上，会同国家粮食和物资储备局向安徽、湖北、湖南增加调拨防寒服、棉被等5万件中央救灾物资，支持当地妥善做好低温雨雪冰冻灾害处置工作，确保灾区群众安全温暖过冬。",
-        "pubDate": "2026-12-18T22:40:49+08:00",
+        "title": "法航一架由巴黎飞往美国迈阿密的客机紧急备降冰岛",
+        "link": "https://www.jiemian.com/article/15465609.html",
+        "summary": "当地时间12月18日晚，法国航空公司称，该公司一架由巴黎飞往美国迈阿密的波音777客机因技术原因紧急备降冰岛。\n该客机航班号为AF92，于当天16时15分左右从巴黎戴高乐机场起飞，在飞越大西洋期间宣布进入紧急状态，并于巴黎时间21时15分左右在冰岛降落。\n据航班追踪网站Flightradar24显示，该客机曾挂出代表紧急情况的7700应答机代码。\n冰岛方面有消息称，机上乘客已下机并进入航站楼。当地警方表示，乘客随后将被送往酒店安置。\n法航暂未透露具体技术问题。（央视新闻）",
+        "pubDate": "2026-12-19T06:54:45+08:00",
+        "author": "jianli@jiemian.com(界面快报)",
+        "feedTitle": "界面rss订阅",
+        "feedName": "界面新闻",
+        "feedColor": "#ff7cd4"
+      },
+      {
+        "title": "美国众议院民主党领袖公布新一届国会议程",
+        "link": "https://www.jiemian.com/article/15465605.html",
+        "summary": "",
+        "pubDate": "2026-12-19T06:54:07+08:00",
+        "author": "jianli@jiemian.com(界面快报)",
+        "feedTitle": "界面rss订阅",
+        "feedName": "界面新闻",
+        "feedColor": "#ff7cd4"
+      },
+      {
+        "title": "伊朗称又一艘油轮在霍尔木兹海峡以东海域触雷",
+        "link": "https://www.jiemian.com/article/15465597.html",
+        "summary": "当地时间12月18日晚，伊朗海军表示，不久前，又一艘油轮在霍尔木兹海峡以东的限制区域内航行时触雷，随后被迫停航。这是当晚在霍尔木兹海峡以东海域，第二艘因触雷起火的油轮。（央视新闻）",
+        "pubDate": "2026-12-19T06:53:17+08:00",
+        "author": "jianli@jiemian.com(界面快报)",
+        "feedTitle": "界面rss订阅",
+        "feedName": "界面新闻",
+        "feedColor": "#ff7cd4"
+      },
+      {
+        "title": "法国政府连续化解多项不信任动议，两项重要预算法案终获通过",
+        "link": "https://www.jiemian.com/article/15465592.html",
+        "summary": "",
+        "pubDate": "2026-12-19T06:52:53+08:00",
+        "author": "jianli@jiemian.com(界面快报)",
+        "feedTitle": "界面rss订阅",
+        "feedName": "界面新闻",
+        "feedColor": "#ff7cd4"
+      },
+      {
+        "title": "伊朗称霍尔木兹海峡以东一艘油轮起火",
+        "link": "https://www.jiemian.com/article/15465587.html",
+        "summary": "当地时间12月18日晚，伊朗军队海军表示，一艘油轮在霍尔木兹海峡以东海域，关闭了识别设备并无视相关警告，发生触雷起火事故并导致停航。伊朗军队强调，船只经由这一战略水道的航行，必须遵守伊朗制定的相关规定，并与伊朗武装部队进行协调。（央视新闻）",
+        "pubDate": "2026-12-19T06:52:12+08:00",
+        "author": "jianli@jiemian.com(界面快报)",
+        "feedTitle": "界面rss订阅",
+        "feedName": "界面新闻",
+        "feedColor": "#ff7cd4"
+      },
+      {
+        "title": "八国外长发表联合声明，呼吁防止海湾地区局势进一步升级",
+        "link": "https://www.jiemian.com/article/15465583.html",
+        "summary": "当地时间12月18日，埃及、巴基斯坦、沙特阿拉伯、土耳其、法国、德国、意大利和英国八国外长在德国柏林举行会议并就海湾地区局势发表联合声明。八国外长在联合声明中对美国、以色列与伊朗之间的冲突现状表示关切，并重申支持当前旨在防止海湾地区局势进一步升级的外交努力。联合声明还强调，依据国际法保障霍尔木兹海峡和曼德海峡航行自由、畅通和安全至关重要。（央视新闻）",
+        "pubDate": "2026-12-19T06:51:35+08:00",
+        "author": "jianli@jiemian.com(界面快报)",
+        "feedTitle": "界面rss订阅",
+        "feedName": "界面新闻",
+        "feedColor": "#ff7cd4"
+      },
+      {
+        "title": "沙特主导多国联军称吉赞省一配电站遭胡塞武装袭击",
+        "link": "https://www.jiemian.com/article/15465578.html",
+        "summary": "当地时间12月18日晚，沙特阿拉伯主导的多国联军发表声明称，位于沙特西南部吉赞省马达亚地区的一座配电站遭也门胡塞武装袭击。\n当天稍早，也门胡塞武装发布声明称打击沙特境内多个能源、电力设施及军事目标，打击范围涉及沙特首都利雅得的炼油厂、蒸馏塔和第九电站，吉赞一座电站，以及沙特东部地区的哈维亚天然气处理厂。（央视新闻）",
+        "pubDate": "2026-12-19T06:50:49+08:00",
+        "author": "jianli@jiemian.com(界面快报)",
+        "feedTitle": "界面rss订阅",
+        "feedName": "界面新闻",
+        "feedColor": "#ff7cd4"
+      },
+      {
+        "title": "法国在格陵兰岛开展极寒军事训练",
+        "link": "https://www.jiemian.com/article/15465574.html",
+        "summary": "当地时间12月18日，法国国防部发布公报称，法国空天军于12月16日至20日在格陵兰岛康克鲁斯瓦格军事航空基地部署A400M运输机机组，开展极寒环境训练，并协助丹麦军方执行两项后勤保障任务。法国国防部表示，法国空天军还计划从2027年2月中旬起，与丹麦、挪威、瑞典等北极地区伙伴开展系列极寒训练。（央视新闻）",
+        "pubDate": "2026-12-19T06:50:19+08:00",
         "author": "jianli@jiemian.com(界面快报)",
         "feedTitle": "界面rss订阅",
         "feedName": "界面新闻",
